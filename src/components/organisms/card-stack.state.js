@@ -15,7 +15,7 @@ export const stackItemState = (index, current, total) => {
     const offset = index - current;
     if (offset < 0) {
         // Already passed: moved out to the left.
-        return { transform: "translateX(-120%) rotate(-8deg)", opacity: "0", "z-index": "0", "pointer-events": "none" };
+        return { transform: "translateX(-50%) rotate(-8deg)", opacity: "0", "z-index": "0", "pointer-events": "none" };
     }
     if (offset === 0) {
         return { transform: "rotate(0deg) scale(1)", opacity: "1", "z-index": String(total), "pointer-events": "auto" };
