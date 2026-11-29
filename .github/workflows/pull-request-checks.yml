@@ -1,0 +1,54 @@
+name: Pull request checks
+
+on:
+    pull_request:
+    push:
+        branches: [main]
+
+jobs:
+    checks:
+        name: Lint, tests, build, audits
+        runs-on: ubuntu-latest
+        steps:
+            - name: Checkout
+              # Full history: Chromatic diffs against previous snapshots.
+              uses: actions/checkout@v6
+              with:
+                  fetch-depth: 0
+
+            - name: Node.js
+              uses: actions/setup-node@v6
+              with:
+                  node-version-file: .nvmrc
+                  cache: npm
+
+            - name: Install dependencies
+              run: npm ci
+
+            - name: Install Playwright browsers
+              run: npx playwright install --with-deps chromium firefox webkit
+
+            - name: Lint
+              run: npm run lint
+
+            - name: SSR tests
+              run: npm run test:ssr
+
+            - name: Browser tests
+              run: npm run test:browsers
+
+            - name: Build package
+              run: npm run build
+
+            - name: Dist smoke test
+              run: npm run test:dist
+
+            - name: Lighthouse audits
+              run: npm run test:lighthouse
+
+            # Skips automatically until the CHROMATIC_PROJECT_TOKEN secret exists (e.g. on forks).
+            - name: Chromatic visual tests
+              if: ${{ secrets.CHROMATIC_PROJECT_TOKEN != '' }}
+              run: npm run chromatic
+              env:
+                  CHROMATIC_PROJECT_TOKEN: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}

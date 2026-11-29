@@ -1,6 +1,6 @@
 {
   "staticDistDir": "./storybook-static",
-  "stories": ["pages-homepage--default", "pages-cardgridpage--default"],
+  "stories": ["pages-homepage--default", "pages-cardgridpage--default", "pages-projectdetail--default"],
   "numberOfRuns": 3,
   "preset": "desktop",
   "budgets": {
