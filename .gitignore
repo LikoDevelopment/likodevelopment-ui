@@ -4,6 +4,7 @@
 /example/
 /artifacts/
 /storybook-static/
+/.idea/
 /.lighthouse-reports/
 /__screenshots__/
 *.log
