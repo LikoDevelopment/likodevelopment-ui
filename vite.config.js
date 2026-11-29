@@ -15,6 +15,7 @@ const elementEntries = Object.fromEntries(
 );
 
 export default defineConfig({
+    base: "./",
     build: {
         outDir: "dist",
         emptyOutDir: true,
