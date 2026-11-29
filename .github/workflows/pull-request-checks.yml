@@ -9,6 +9,8 @@ jobs:
     checks:
         name: Lint, tests, build, audits
         runs-on: ubuntu-latest
+        env:
+            CHROMATIC_PROJECT_TOKEN: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
         steps:
             - name: Checkout
               # Full history: Chromatic diffs against previous snapshots.
@@ -48,7 +50,5 @@ jobs:
 
             # Skips automatically until the CHROMATIC_PROJECT_TOKEN secret exists (e.g. on forks).
             - name: Chromatic visual tests
-              if: ${{ secrets.CHROMATIC_PROJECT_TOKEN != '' }}
+              if: ${{ env.CHROMATIC_PROJECT_TOKEN != '' }}
               run: npm run chromatic
-              env:
-                  CHROMATIC_PROJECT_TOKEN: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
