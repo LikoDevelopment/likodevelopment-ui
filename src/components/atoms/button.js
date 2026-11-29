@@ -21,7 +21,7 @@ const SIZE_CLASSES = {
 /** @param {ButtonProps} props */
 export const buttonTemplate = ({ label, primary = false, size = "medium", backgroundColor, href, target, action }) => {
     const className = cx(
-        tw`slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline`,
+        tw`slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline`,
         SIZE_CLASSES[size] || SIZE_CLASSES.medium,
         primary ? tw`bg-foreground-80 text-white` : tw`bg-background-80 text-text`,
     );

@@ -4,7 +4,7 @@ exports[`server rendering > Atoms/Button/AsLink renders valid markup 1`] = `
 "<a
             href="https://example.com"
             
-            class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white"
+            class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white"
             style="--slide-hover-bg: var(--color-foreground-100)"
             
             >Go to Example</a
@@ -15,20 +15,20 @@ exports[`server rendering > Atoms/Button/AsLinkNewTab renders valid markup 1`] =
 "<a
             href="https://example.com"
              target="_blank" rel="noopener noreferrer"
-            class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-background-80 text-text"
+            class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-background-80 text-text"
             style="--slide-hover-bg: var(--color-background-60)"
             
             >Open in New Tab</a
         >"
 `;
 
-exports[`server rendering > Atoms/Button/Large renders valid markup 1`] = `"<button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-6 py-3 text-base bg-background-80 text-text" style="--slide-hover-bg: var(--color-background-60)" >Button</button>"`;
+exports[`server rendering > Atoms/Button/Large renders valid markup 1`] = `"<button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-6 py-3 text-base bg-background-80 text-text" style="--slide-hover-bg: var(--color-background-60)" >Button</button>"`;
 
-exports[`server rendering > Atoms/Button/Primary renders valid markup 1`] = `"<button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)" >Button</button>"`;
+exports[`server rendering > Atoms/Button/Primary renders valid markup 1`] = `"<button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)" >Button</button>"`;
 
-exports[`server rendering > Atoms/Button/Secondary renders valid markup 1`] = `"<button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-background-80 text-text" style="--slide-hover-bg: var(--color-background-60)" >Button</button>"`;
+exports[`server rendering > Atoms/Button/Secondary renders valid markup 1`] = `"<button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-background-80 text-text" style="--slide-hover-bg: var(--color-background-60)" >Button</button>"`;
 
-exports[`server rendering > Atoms/Button/Small renders valid markup 1`] = `"<button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-4 py-2.5 text-xs bg-background-80 text-text" style="--slide-hover-bg: var(--color-background-60)" >Button</button>"`;
+exports[`server rendering > Atoms/Button/Small renders valid markup 1`] = `"<button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-4 py-2.5 text-xs bg-background-80 text-text" style="--slide-hover-bg: var(--color-background-60)" >Button</button>"`;
 
 exports[`server rendering > Atoms/Tag/Active renders valid markup 1`] = `"<span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-foreground-60 text-white">Active Tag</span>"`;
 
@@ -38,26 +38,26 @@ exports[`server rendering > Atoms/Tag/Toggleable renders valid markup 1`] = `"<l
 
 exports[`server rendering > Atoms/Tag/ToggleableActive renders valid markup 1`] = `"<liko-tag data-label="Active Tag"><button type="button" class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold slide-hover cursor-pointer border-0 bg-background-80 text-text select-none [--slide-hover-bg:var(--color-background-60)] aria-pressed:bg-foreground-60 aria-pressed:text-white aria-pressed:[--slide-hover-bg:var(--color-foreground-80)]" aria-pressed="true">Active Tag</button></liko-tag>"`;
 
-exports[`server rendering > Molecules/ButtonList/AllSecondary renders valid markup 1`] = `"<div class="flex flex-wrap items-center gap-3"><button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-background-80 text-text" style="--slide-hover-bg: var(--color-background-60)" >Overview</button><button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-background-80 text-text" style="--slide-hover-bg: var(--color-background-60)" >Details</button><button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-background-80 text-text" style="--slide-hover-bg: var(--color-background-60)" >Contact</button></div>"`;
+exports[`server rendering > Molecules/ButtonList/AllSecondary renders valid markup 1`] = `"<div class="flex flex-wrap items-center gap-3"><button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-background-80 text-text" style="--slide-hover-bg: var(--color-background-60)" >Overview</button><button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-background-80 text-text" style="--slide-hover-bg: var(--color-background-60)" >Details</button><button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-background-80 text-text" style="--slide-hover-bg: var(--color-background-60)" >Contact</button></div>"`;
 
-exports[`server rendering > Molecules/ButtonList/MultiplePrimary renders valid markup 1`] = `"<div class="flex flex-wrap items-center gap-3"><button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)" >Accept</button><button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)" >Decline</button></div>"`;
+exports[`server rendering > Molecules/ButtonList/MultiplePrimary renders valid markup 1`] = `"<div class="flex flex-wrap items-center gap-3"><button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)" >Accept</button><button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)" >Decline</button></div>"`;
 
-exports[`server rendering > Molecules/ButtonList/PrimaryAndSecondary renders valid markup 1`] = `"<div class="flex flex-wrap items-center gap-3"><button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)" >Get Started</button><button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-background-80 text-text" style="--slide-hover-bg: var(--color-background-60)" >Learn More</button></div>"`;
+exports[`server rendering > Molecules/ButtonList/PrimaryAndSecondary renders valid markup 1`] = `"<div class="flex flex-wrap items-center gap-3"><button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)" >Get Started</button><button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-background-80 text-text" style="--slide-hover-bg: var(--color-background-60)" >Learn More</button></div>"`;
 
-exports[`server rendering > Molecules/ButtonList/SingleButton renders valid markup 1`] = `"<div class="flex flex-wrap items-center gap-3"><button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-6 py-3 text-base bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)" >Visit Project</button></div>"`;
+exports[`server rendering > Molecules/ButtonList/SingleButton renders valid markup 1`] = `"<div class="flex flex-wrap items-center gap-3"><button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-6 py-3 text-base bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)" >Visit Project</button></div>"`;
 
 exports[`server rendering > Molecules/ButtonList/WithLinks renders valid markup 1`] = `
 "<div class="flex flex-wrap items-center gap-3"><a
             href="https://store.steampowered.com"
              target="_blank" rel="noopener noreferrer"
-            class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white"
+            class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white"
             style="--slide-hover-bg: var(--color-foreground-100)"
             
             >Steam</a
         ><a
             href="/press"
             
-            class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-background-80 text-text"
+            class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-background-80 text-text"
             style="--slide-hover-bg: var(--color-background-60)"
             
             >Press kit</a
@@ -96,7 +96,7 @@ exports[`server rendering > Molecules/Card/WithButton renders valid markup 1`] =
         <img src="https://placehold.co/600x400" alt="Placeholder image" class="h-48 w-full object-cover" />
         <div class="flex grow flex-col p-5">
             <h3>Card Heading</h3><p class="text-sm leading-relaxed text-foreground-60">This card has an action button at the bottom.</p><div class="mt-auto pt-4">
-                          <button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Learn More</button>
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Learn More</button>
                       </div>
         </div>
     </div>"
@@ -113,7 +113,7 @@ exports[`server rendering > Molecules/Card/WithLink renders valid markup 1`] = `
                           <a
             href="https://example.com"
             
-            class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white"
+            class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white"
             style="--slide-hover-bg: var(--color-foreground-100)"
             
             >Read more</a
@@ -147,7 +147,7 @@ exports[`server rendering > Molecules/Card/WithTagsAndButton renders valid marku
                   </div>
         <div class="flex grow flex-col p-5">
             <h3>Card Heading</h3><p class="text-sm leading-relaxed text-foreground-60">A fully featured card with image, tags, and a button.</p><div class="mt-auto pt-4">
-                          <button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Learn More</button>
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Learn More</button>
                       </div>
         </div>
     </div>"
@@ -415,7 +415,7 @@ exports[`server rendering > Organisms/CardFilter/Default renders valid markup 1`
                   </div>
         <div class="flex grow flex-col p-5">
             <h3>Mountain Retreat</h3><p class="text-sm leading-relaxed text-foreground-60">Escape to the serene mountains and enjoy breathtaking views with fresh alpine air.</p><div class="mt-auto pt-4">
-                          <button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Book Now</button>
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Book Now</button>
                       </div>
         </div>
     </div><div
@@ -427,7 +427,7 @@ exports[`server rendering > Organisms/CardFilter/Default renders valid markup 1`
                   </div>
         <div class="flex grow flex-col p-5">
             <h3>Ocean Breeze</h3><p class="text-sm leading-relaxed text-foreground-60">Relax by the coast with the soothing sound of waves and golden sunsets.</p><div class="mt-auto pt-4">
-                          <button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Explore</button>
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Explore</button>
                       </div>
         </div>
     </div><div
@@ -439,7 +439,7 @@ exports[`server rendering > Organisms/CardFilter/Default renders valid markup 1`
                   </div>
         <div class="flex grow flex-col p-5">
             <h3>Forest Walk</h3><p class="text-sm leading-relaxed text-foreground-60">Discover hidden trails through ancient forests and reconnect with nature.</p><div class="mt-auto pt-4">
-                          <button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Enjoy</button>
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Enjoy</button>
                       </div>
         </div>
     </div><div
@@ -451,7 +451,7 @@ exports[`server rendering > Organisms/CardFilter/Default renders valid markup 1`
                   </div>
         <div class="flex grow flex-col p-5">
             <h3>City Lights</h3><p class="text-sm leading-relaxed text-foreground-60">Experience the vibrant nightlife and cultural richness of the city.</p><div class="mt-auto pt-4">
-                          <button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Discover</button>
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Discover</button>
                       </div>
         </div>
     </div><div
@@ -473,7 +473,7 @@ exports[`server rendering > Organisms/CardFilter/Default renders valid markup 1`
                   </div>
         <div class="flex grow flex-col p-5">
             <h3>Lake Serenity</h3><p class="text-sm leading-relaxed text-foreground-60">Find peace by the still waters of a pristine mountain lake.</p><div class="mt-auto pt-4">
-                          <button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Visit</button>
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Visit</button>
                       </div>
         </div>
     </div>
@@ -492,7 +492,7 @@ exports[`server rendering > Organisms/CardGrid/Default renders valid markup 1`] 
                   </div>
         <div class="flex grow flex-col p-5">
             <h3>Mountain Retreat</h3><p class="text-sm leading-relaxed text-foreground-60">Escape to the serene mountains and enjoy breathtaking views with fresh alpine air.</p><div class="mt-auto pt-4">
-                          <button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Book Now</button>
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Book Now</button>
                       </div>
         </div>
     </div><div
@@ -504,7 +504,7 @@ exports[`server rendering > Organisms/CardGrid/Default renders valid markup 1`] 
                   </div>
         <div class="flex grow flex-col p-5">
             <h3>Ocean Breeze</h3><p class="text-sm leading-relaxed text-foreground-60">Relax by the coast with the soothing sound of waves and golden sunsets.</p><div class="mt-auto pt-4">
-                          <button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Explore</button>
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Explore</button>
                       </div>
         </div>
     </div><div
@@ -516,7 +516,7 @@ exports[`server rendering > Organisms/CardGrid/Default renders valid markup 1`] 
                   </div>
         <div class="flex grow flex-col p-5">
             <h3>Forest Walk</h3><p class="text-sm leading-relaxed text-foreground-60">Discover hidden trails through ancient forests and reconnect with nature.</p><div class="mt-auto pt-4">
-                          <button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Enjoy</button>
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Enjoy</button>
                       </div>
         </div>
     </div>
@@ -534,7 +534,7 @@ exports[`server rendering > Organisms/CardGrid/SixCards renders valid markup 1`]
                   </div>
         <div class="flex grow flex-col p-5">
             <h3>Mountain Retreat</h3><p class="text-sm leading-relaxed text-foreground-60">Escape to the serene mountains and enjoy breathtaking views with fresh alpine air.</p><div class="mt-auto pt-4">
-                          <button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Book Now</button>
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Book Now</button>
                       </div>
         </div>
     </div><div
@@ -546,7 +546,7 @@ exports[`server rendering > Organisms/CardGrid/SixCards renders valid markup 1`]
                   </div>
         <div class="flex grow flex-col p-5">
             <h3>Ocean Breeze</h3><p class="text-sm leading-relaxed text-foreground-60">Relax by the coast with the soothing sound of waves and golden sunsets.</p><div class="mt-auto pt-4">
-                          <button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Explore</button>
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Explore</button>
                       </div>
         </div>
     </div><div
@@ -558,7 +558,7 @@ exports[`server rendering > Organisms/CardGrid/SixCards renders valid markup 1`]
                   </div>
         <div class="flex grow flex-col p-5">
             <h3>Forest Walk</h3><p class="text-sm leading-relaxed text-foreground-60">Discover hidden trails through ancient forests and reconnect with nature.</p><div class="mt-auto pt-4">
-                          <button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Enjoy</button>
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Enjoy</button>
                       </div>
         </div>
     </div><div
@@ -570,7 +570,7 @@ exports[`server rendering > Organisms/CardGrid/SixCards renders valid markup 1`]
                   </div>
         <div class="flex grow flex-col p-5">
             <h3>City Lights</h3><p class="text-sm leading-relaxed text-foreground-60">Experience the vibrant nightlife and cultural richness of the city.</p><div class="mt-auto pt-4">
-                          <button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Discover</button>
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Discover</button>
                       </div>
         </div>
     </div><div
@@ -592,7 +592,7 @@ exports[`server rendering > Organisms/CardGrid/SixCards renders valid markup 1`]
                   </div>
         <div class="flex grow flex-col p-5">
             <h3>Lake Serenity</h3><p class="text-sm leading-relaxed text-foreground-60">Find peace by the still waters of a pristine mountain lake.</p><div class="mt-auto pt-4">
-                          <button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Visit</button>
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Visit</button>
                       </div>
         </div>
     </div>
@@ -610,7 +610,7 @@ exports[`server rendering > Organisms/CardGrid/TwoCards renders valid markup 1`]
                   </div>
         <div class="flex grow flex-col p-5">
             <h3>City Lights</h3><p class="text-sm leading-relaxed text-foreground-60">Experience the vibrant nightlife and cultural richness of the city.</p><div class="mt-auto pt-4">
-                          <button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Discover</button>
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Discover</button>
                       </div>
         </div>
     </div><div
@@ -1802,7 +1802,7 @@ exports[`server rendering > Pages/CardGridPage/Default renders valid markup 1`] 
 "<div class="mx-auto max-w-6xl px-6 py-12">
         <h1>Our Destinations</h1><h2>Handpicked experiences for you</h2><p>Browse our curated collection of unique travel destinations. Each one has been carefully selected to offer you an unforgettable experience.</p>
         <div class="mb-10">
-            <button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-6 py-3 text-base bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="page-button">Get Started</button>
+            <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-6 py-3 text-base bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="page-button">Get Started</button>
         </div>
         <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
         <div
@@ -1814,7 +1814,7 @@ exports[`server rendering > Pages/CardGridPage/Default renders valid markup 1`] 
                   </div>
         <div class="flex grow flex-col p-5">
             <h3>Mountain Retreat</h3><p class="text-sm leading-relaxed text-foreground-60">Escape to the serene mountains and enjoy breathtaking views with fresh alpine air.</p><div class="mt-auto pt-4">
-                          <button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Book Now</button>
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Book Now</button>
                       </div>
         </div>
     </div><div
@@ -1826,7 +1826,7 @@ exports[`server rendering > Pages/CardGridPage/Default renders valid markup 1`] 
                   </div>
         <div class="flex grow flex-col p-5">
             <h3>Ocean Breeze</h3><p class="text-sm leading-relaxed text-foreground-60">Relax by the coast with the soothing sound of waves and golden sunsets.</p><div class="mt-auto pt-4">
-                          <button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Explore</button>
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Explore</button>
                       </div>
         </div>
     </div><div
@@ -1838,7 +1838,7 @@ exports[`server rendering > Pages/CardGridPage/Default renders valid markup 1`] 
                   </div>
         <div class="flex grow flex-col p-5">
             <h3>Forest Walk</h3><p class="text-sm leading-relaxed text-foreground-60">Discover hidden trails through ancient forests and reconnect with nature.</p><div class="mt-auto pt-4">
-                          <button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Enjoy</button>
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Enjoy</button>
                       </div>
         </div>
     </div>
@@ -1991,7 +1991,7 @@ exports[`server rendering > Pages/HomePage/Default renders valid markup 1`] = `
                   </div>
         <div class="flex grow flex-col p-5">
             <h3>Mountain Retreat</h3><p class="text-sm leading-relaxed text-foreground-60">Escape to the serene mountains and enjoy breathtaking views with fresh alpine air.</p><div class="mt-auto pt-4">
-                          <button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Book Now</button>
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Book Now</button>
                       </div>
         </div>
     </div><div
@@ -2003,7 +2003,7 @@ exports[`server rendering > Pages/HomePage/Default renders valid markup 1`] = `
                   </div>
         <div class="flex grow flex-col p-5">
             <h3>Ocean Breeze</h3><p class="text-sm leading-relaxed text-foreground-60">Relax by the coast with the soothing sound of waves and golden sunsets.</p><div class="mt-auto pt-4">
-                          <button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Explore</button>
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Explore</button>
                       </div>
         </div>
     </div><div
@@ -2015,7 +2015,7 @@ exports[`server rendering > Pages/HomePage/Default renders valid markup 1`] = `
                   </div>
         <div class="flex grow flex-col p-5">
             <h3>Forest Walk</h3><p class="text-sm leading-relaxed text-foreground-60">Discover hidden trails through ancient forests and reconnect with nature.</p><div class="mt-auto pt-4">
-                          <button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Enjoy</button>
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Enjoy</button>
                       </div>
         </div>
     </div><div
@@ -2027,7 +2027,7 @@ exports[`server rendering > Pages/HomePage/Default renders valid markup 1`] = `
                   </div>
         <div class="flex grow flex-col p-5">
             <h3>City Lights</h3><p class="text-sm leading-relaxed text-foreground-60">Experience the vibrant nightlife and cultural richness of the city.</p><div class="mt-auto pt-4">
-                          <button type="button" class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Discover</button>
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Discover</button>
                       </div>
         </div>
     </div><div
@@ -2301,14 +2301,14 @@ exports[`server rendering > Pages/ProjectDetail/Default renders valid markup 1`]
                 <h1>Alpine Retreat Resort</h1><h2>A luxury mountain getaway</h2><p>Nestled in the heart of the Swiss Alps, this resort offers an unparalleled experience of nature and comfort. Every detail has been carefully crafted to provide guests with a serene escape from the everyday hustle.</p><div class="mb-10"><div class="flex flex-wrap items-center gap-3"><a
             href="https://example.com"
              target="_blank" rel="noopener noreferrer"
-            class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white"
+            class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white"
             style="--slide-hover-bg: var(--color-foreground-100)"
             
             >Visit Project</a
         ><a
             href="mailto:hello@example.com"
             
-            class="slide-hover inline-block cursor-pointer rounded-3xl border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-background-80 text-text"
+            class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-background-80 text-text"
             style="--slide-hover-bg: var(--color-background-60)"
             
             >Contact Us</a

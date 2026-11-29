@@ -33,4 +33,14 @@
     --color-success: var(--color-accent-100);
     --color-warning: #d4af37;
     --color-error: #b04f3f;
+
+    /* square corners (rounded-full stays circular) */
+    --radius-xs: 0;
+    --radius-sm: 0;
+    --radius-md: 0;
+    --radius-lg: 0;
+    --radius-xl: 0;
+    --radius-2xl: 0;
+    --radius-3xl: 0;
+    --radius-4xl: 0;
 }
