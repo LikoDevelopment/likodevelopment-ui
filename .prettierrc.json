@@ -1,0 +1,11 @@
+{
+  "tailwindStylesheet": "./src/styles.css",
+  "tailwindFunctions": ["tw"],
+  "embeddedLanguageFormatting": "off",
+  "semi": true,
+  "singleQuote": false,
+  "tabWidth": 4,
+  "useTabs": false,
+  "printWidth": 120,
+  "plugins": ["prettier-plugin-tailwindcss"]
+}

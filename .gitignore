@@ -1,0 +1,9 @@
+/node_modules/
+/dist/
+/cdn/
+/example/
+/artifacts/
+/storybook-static/
+/.lighthouse-reports/
+/__screenshots__/
+*.log

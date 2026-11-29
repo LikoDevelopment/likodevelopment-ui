@@ -1,0 +1,104 @@
+{
+  "name": "@likodevelopment/ui",
+  "version": "0.1.0",
+  "description": "Server-side-ready UI components in plain JavaScript: HTML render functions plus small custom elements for interactivity",
+  "type": "module",
+  "main": "./dist/server.js",
+  "types": "./dist/types/server.d.ts",
+  "style": "./dist/styles.css",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/types/server.d.ts",
+      "default": "./dist/server.js"
+    },
+    "./server": {
+      "types": "./dist/types/server.d.ts",
+      "default": "./dist/server.js"
+    },
+    "./client": {
+      "types": "./dist/types/client.d.ts",
+      "default": "./dist/client.js"
+    },
+    "./elements/*": "./dist/elements/*.js",
+    "./styles.css": "./dist/styles.css"
+  },
+  "sideEffects": [
+    "./dist/client.js",
+    "./dist/elements/*.js",
+    "*.css"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "npm run storybook",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
+    "build": "vite build && npm run build:types",
+    "build:types": "tsc -p tsconfig.build.json",
+    "build:cdn": "npm run build && node scripts/build-cdn.mjs",
+    "build:example": "node scripts/build-example.mjs",
+    "test": "vitest run",
+    "test:ssr": "vitest run --project ssr",
+    "test:a11y": "vitest run --project storybook",
+    "test:browsers": "TEST_BROWSERS=chromium,firefox,webkit vitest run --project storybook --project hydration",
+    "test:dist": "node scripts/check-dist.mjs",
+    "test:lighthouse": "npm run build-storybook && npm run lighthouse",
+    "lighthouse": "node scripts/lighthouse.mjs",
+    "chromatic": "chromatic",
+    "typecheck": "tsc -p tsconfig.json",
+    "format": "prettier --write './src/**/*.{css,js}' './stories/**/*.js' './tests/**/*.js' './scripts/**/*.mjs'",
+    "format:check": "prettier --check './src/**/*.{css,js}' './stories/**/*.js' './tests/**/*.js' './scripts/**/*.mjs'",
+    "lint:js": "eslint './src/**/*.js' './stories/**/*.js' './tests/**/*.js' './scripts/**/*.mjs'",
+    "lint": "npm run format:check && npm run lint:js && npm run typecheck",
+    "package": "node -e \"require('node:fs').mkdirSync('artifacts', { recursive: true })\" && npm pack --pack-destination artifacts",
+    "package:check": "npm pack --dry-run",
+    "prepack": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LikoDevelopment/likodevelopment-ui.git"
+  },
+  "keywords": [
+    "web-components",
+    "ssr",
+    "storybook",
+    "tailwindcss",
+    "vanilla-js"
+  ],
+  "author": "Linus Kohler",
+  "license": "UNLICENSED",
+  "bugs": {
+    "url": "https://github.com/LikoDevelopment/likodevelopment-ui/issues"
+  },
+  "homepage": "https://github.com/LikoDevelopment/likodevelopment-ui#readme",
+  "devDependencies": {
+    "@chromatic-com/storybook": "^5.6.0",
+    "@eslint/js": "^10.0.1",
+    "@storybook/addon-a11y": "^10.6.9",
+    "@storybook/addon-docs": "^10.6.9",
+    "@storybook/addon-vitest": "^10.6.9",
+    "@storybook/html-vite": "^10.6.9",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@vitest/browser-playwright": "^5.1.2",
+    "chromatic": "^18.15.3",
+    "chrome-launcher": "^1.2.3",
+    "eslint": "^10.16.0",
+    "eslint-plugin-storybook": "^10.6.9",
+    "globals": "^17.14.0",
+    "lighthouse": "^13.6.0",
+    "playwright": "^1.65.1",
+    "postcss": "^8.5.34",
+    "prettier": "^3.10.1",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "storybook": "^10.6.9",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}
