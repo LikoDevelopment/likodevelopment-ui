@@ -6,8 +6,14 @@ const root = fileURLToPath(new URL("../", import.meta.url));
 const pkg = JSON.parse(await readFile(`${root}package.json`, "utf8"));
 const server = await import(`${root}dist/server.js`);
 
+const source = await readFile(`${root}src/server.js`, "utf8");
+const expected = source.match(/export\s*\{\s*render\w+\s*\}/g)?.length ?? 0;
+
 const renderers = Object.keys(server).filter((name) => name.startsWith("render"));
-if (renderers.length < 17) throw new Error(`Expected at least 17 render functions, found ${renderers.length}`);
+if (renderers.length !== expected) throw new Error(`Expected ${expected} render functions, found ${renderers.length}`);
+for (const name of renderers) {
+    if (typeof server[name] !== "function") throw new Error(`${name} is not a function`);
+}
 
 const markup = server.renderCard({ heading: "Package check", tags: [{ label: "ok" }] });
 if (!markup.includes("<h3>Package check</h3>")) throw new Error(`Unexpected markup: ${markup}`);
