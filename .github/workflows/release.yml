@@ -52,7 +52,7 @@ jobs:
 
             # Conventional Commits since the previous tag, grouped into release-notes.md.
             - name: Generate release notes
-              uses: orhunp/git-cliff-action@v4
+              uses: orhun/git-cliff-action@v4
               with:
                   config: cliff.toml
                   args: --latest --output release-notes.md
