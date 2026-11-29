@@ -35,9 +35,16 @@ export const buttonTemplate = ({ label, primary = false, size = "medium", backgr
 
     if (url) {
         const rel = target === "_blank" ? "noopener noreferrer" : null;
-        return html`<a href="${url}"${attr("target", target)}${attr("rel", rel)} class="${className}" style="${style}"${actionAttr}>${label}</a>`;
+        return html`<a
+            href="${url}"
+            ${attr("target", target)}${attr("rel", rel)}
+            class="${className}"
+            style="${style}"
+            ${actionAttr}
+            >${label}</a
+        >`;
     }
-    return html`<button type="button" class="${className}" style="${style}"${actionAttr}>${label}</button>`;
+    return html`<button type="button" class="${className}" style="${style}" ${actionAttr}>${label}</button>`;
 };
 
 /** Renders a button, or a link styled as a button when `href` is set. */

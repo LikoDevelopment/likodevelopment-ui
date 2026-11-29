@@ -32,5 +32,7 @@ export const icon = (name, { size = 18 } = {}) => {
         stroke-linejoin="round"
         aria-hidden="true"
         focusable="false"
-    >${paths.map((d) => html`<path d="${d}"></path>`)}</svg>`;
+    >
+        ${paths.map((d) => html`<path d="${d}"></path>`)}
+    </svg>`;
 };

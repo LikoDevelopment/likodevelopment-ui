@@ -13,14 +13,16 @@ import { cardTemplate } from "../molecules/card.js";
 
 /** @param {CardGridProps} props */
 export const cardGridTemplate = ({ cards = [], className, filterable = false }) =>
-    html`<div class="${cx(tw`grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3`, className)}">${cards.map((card) =>
-        cardTemplate({
-            ...card,
-            attributes: filterable
-                ? attr("data-tags", JSON.stringify((card.tags || []).map((tag) => tag.label)))
-                : undefined,
-        }),
-    )}</div>`;
+    html`<div class="${cx(tw`grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3`, className)}">
+        ${cards.map((card) =>
+            cardTemplate({
+                ...card,
+                attributes: filterable
+                    ? attr("data-tags", JSON.stringify((card.tags || []).map((tag) => tag.label)))
+                    : undefined,
+            }),
+        )}
+    </div>`;
 
 /** Renders a responsive grid of cards (1, 2 or 3 columns). */
 export const renderCardGrid = toRenderer(cardGridTemplate);

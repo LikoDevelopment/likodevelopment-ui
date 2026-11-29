@@ -19,7 +19,9 @@ export const collectTags = (cards) =>
 
 /** @param {CardFilterProps} props */
 export const cardFilterTemplate = ({ filterLabel, cards = [] }) =>
-    html`<liko-card-filter class="block">${filterBarTemplate({ label: filterLabel, tags: collectTags(cards) })}${cardGridTemplate({ cards, className: "mt-6", filterable: true })}</liko-card-filter>`;
+    html`<liko-card-filter class="block"
+        >${filterBarTemplate({ label: filterLabel, tags: collectTags(cards) })}${cardGridTemplate({ cards, className: "mt-6", filterable: true })}</liko-card-filter
+    >`;
 
 /**
  * Renders a filter bar above a card grid. All cards are visible in the HTML,

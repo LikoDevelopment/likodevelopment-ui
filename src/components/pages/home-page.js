@@ -32,22 +32,33 @@ export const homePageTemplate = ({
     bottomDescription,
     flipCards = [],
 }) => {
-    const hero = html`<div class="flex flex-col gap-10 lg:flex-row lg:items-center lg:gap-16"><div class="flex-1">${title ? html`<h1>${title}</h1>` : ""}${
-        subtitle ? html`<h2>${subtitle}</h2>` : ""
-    }${description ? html`<p>${description}</p>` : ""}${description2 ? html`<p>${description2}</p>` : ""}</div>${
-        stackCards.length > 0 ? html`<div class="w-full flex-1">${cardStackTemplate({ cards: stackCards })}</div>` : ""
-    }</div>`;
+    const hero = html`<div class="flex flex-col gap-10 lg:flex-row lg:items-center lg:gap-16">
+        <div class="flex-1">
+            ${title ? html`<h1>${title}</h1>` : ""}${
+                subtitle ? html`<h2>${subtitle}</h2>` : ""
+            }${description ? html`<p>${description}</p>` : ""}${description2 ? html`<p>${description2}</p>` : ""}
+        </div>
+        ${
+            stackCards.length > 0
+                ? html`<div class="w-full flex-1">${cardStackTemplate({ cards: stackCards })}</div>`
+                : ""
+        }
+    </div>`;
 
     const filter =
         filterCards.length > 0
-            ? html`<section class="mt-16 xl:mt-24">${filterHeading ? html`<h2>${filterHeading}</h2>` : ""}${cardFilterTemplate({ filterLabel, cards: filterCards })}</section>`
+            ? html`<section class="mt-16 xl:mt-24">
+                  ${filterHeading ? html`<h2>${filterHeading}</h2>` : ""}${cardFilterTemplate({ filterLabel, cards: filterCards })}
+              </section>`
             : "";
 
     const bottom =
         bottomHeading || flipCards.length > 0
-            ? html`<section class="mt-16 xl:mt-24">${bottomHeading ? html`<h2>${bottomHeading}</h2>` : ""}${
-                  bottomDescription ? html`<p>${bottomDescription}</p>` : ""
-              }${flipCardGridTemplate({ cards: flipCards })}</section>`
+            ? html`<section class="mt-16 xl:mt-24">
+                  ${bottomHeading ? html`<h2>${bottomHeading}</h2>` : ""}${
+                      bottomDescription ? html`<p>${bottomDescription}</p>` : ""
+                  }${flipCardGridTemplate({ cards: flipCards })}
+              </section>`
             : "";
 
     return html`<div class="mx-auto max-w-6xl px-6 py-12">${hero}${filter}${bottom}</div>`;

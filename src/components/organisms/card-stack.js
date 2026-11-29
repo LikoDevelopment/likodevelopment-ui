@@ -27,14 +27,44 @@ export const cardStackTemplate = ({ cards = [], orientation = "portrait" }) => {
 
     const items = cards.map(
         (card, index) =>
-            html`<div class="absolute inset-0 origin-bottom transition-[transform,opacity] duration-400 ease-[ease] will-change-[transform,opacity]" style="${styles(stackItemState(index, 0, total))}" data-stack-item${attr("inert", index !== 0)}>${stackCardTemplate({ ...card, orientation })}</div>`,
+            html`<div
+                class="absolute inset-0 origin-bottom transition-[transform,opacity] duration-400 ease-[ease] will-change-[transform,opacity]"
+                style="${styles(stackItemState(index, 0, total))}"
+                data-stack-item${attr("inert", index !== 0)}
+            >
+                ${stackCardTemplate({ ...card, orientation })}
+            </div>`,
     );
     const dots = cards.map(
         (_, index) =>
-            html`<button type="button" class="${DOT}" aria-label="Go to card ${index + 1}" aria-current="${index === 0 ? "true" : "false"}" data-stack-dot="${index}"></button>`,
+            html`<button
+                type="button"
+                class="${DOT}"
+                aria-label="Go to card ${index + 1}"
+                aria-current="${index === 0 ? "true" : "false"}"
+                data-stack-dot="${index}"
+            ></button>`,
     );
 
-    return html`<liko-card-stack class="block" data-orientation="${orientation}"><div class="flex flex-col items-center gap-6"><div class="relative w-full touch-pan-y select-none" style="${containerStyle}" data-stack>${items}</div><div class="flex items-center gap-4"><button type="button" class="${NAV_BUTTON}" aria-label="Previous card" data-stack-prev disabled>${icon("chevron-left")}</button><div class="flex items-center gap-1.5">${dots}</div><button type="button" class="${NAV_BUTTON}" aria-label="Next card" data-stack-next${attr("disabled", total === 1)}>${icon("chevron-right")}</button></div></div></liko-card-stack>`;
+    return html`<liko-card-stack class="block" data-orientation="${orientation}"
+        ><div class="flex flex-col items-center gap-6">
+            <div class="relative w-full touch-pan-y select-none" style="${containerStyle}" data-stack>${items}</div>
+            <div class="flex items-center gap-4">
+                <button type="button" class="${NAV_BUTTON}" aria-label="Previous card" data-stack-prev disabled>
+                    ${icon("chevron-left")}
+                </button>
+                <div class="flex items-center gap-1.5">${dots}</div>
+                <button
+                    type="button"
+                    class="${NAV_BUTTON}"
+                    aria-label="Next card"
+                    data-stack-next${attr("disabled", total === 1)}
+                >
+                    ${icon("chevron-right")}
+                </button>
+            </div>
+        </div></liko-card-stack
+    >`;
 };
 
 /** Renders a swipeable stack of image or text cards with previous/next and dot navigation. */

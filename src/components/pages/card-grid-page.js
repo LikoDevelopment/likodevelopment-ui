@@ -23,9 +23,15 @@ export const cardGridPageTemplate = ({
     buttonUrl,
     cards = [],
 }) =>
-    html`<div class="mx-auto max-w-6xl px-6 py-12">${title ? html`<h1>${title}</h1>` : ""}${subtitle ? html`<h2>${subtitle}</h2>` : ""}${
-        description ? html`<p>${description}</p>` : ""
-    }<div class="mb-10">${buttonTemplate({ label: buttonLabel, primary: true, size: "large", href: buttonUrl, action: buttonUrl ? null : "page-button" })}</div>${cardGridTemplate({ cards })}</div>`;
+    html`<div class="mx-auto max-w-6xl px-6 py-12">
+        ${title ? html`<h1>${title}</h1>` : ""}${subtitle ? html`<h2>${subtitle}</h2>` : ""}${
+            description ? html`<p>${description}</p>` : ""
+        }
+        <div class="mb-10">
+            ${buttonTemplate({ label: buttonLabel, primary: true, size: "large", href: buttonUrl, action: buttonUrl ? null : "page-button" })}
+        </div>
+        ${cardGridTemplate({ cards })}
+    </div>`;
 
 /** Renders a page with an intro, a call-to-action and a card grid. */
 export const renderCardGridPage = toRenderer(cardGridPageTemplate);

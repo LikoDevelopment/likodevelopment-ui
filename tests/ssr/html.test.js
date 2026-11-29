@@ -16,6 +16,8 @@ describe("html", () => {
     });
 
     it("joins arrays and skips empty values", () => {
+        // The template must stay compact to assert `html` adds nothing.
+        // prettier-ignore
         expect(html`<ul>${["a", "b"].map((x) => html`<li>${x}</li>`)}</ul>`.toString()).toBe(
             "<ul><li>a</li><li>b</li></ul>",
         );

@@ -27,9 +27,11 @@
     "./styles.css": "./dist/styles.css"
   },
   "sideEffects": [
+    "*.css",
+    "./src/client.js",
+    "./src/**/*.element.js",
     "./dist/client.js",
-    "./dist/elements/*.js",
-    "*.css"
+    "./dist/elements/*.js"
   ],
   "engines": {
     "node": ">=22"
