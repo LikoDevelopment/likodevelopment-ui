@@ -7,6 +7,9 @@ export default {
     parameters: { liko: { render: renderHomePage }, layout: "fullscreen" },
     render: (args) => renderHomePage(args),
     argTypes: {
+        header: { control: "object" },
+        footer: { control: "object" },
+        scrollTop: { control: "object" },
         title: { control: "text" },
         subtitle: { control: "text" },
         description: { control: "text" },
@@ -23,6 +26,30 @@ export default {
 
 export const Default = {
     args: {
+        header: {
+            logoSrc: "https://placehold.co/286x28/151414/ffffff?text=Liko+Development",
+            logoAlt: "Liko Development",
+            nav: [
+                { href: "/#about", label: "About", current: true },
+                { href: "/#projects", label: "Projects" },
+                { href: "/#blog", label: "Blog" },
+                { href: "/#principles", label: "Principles" },
+            ],
+        },
+        footer: {
+            contactHeading: "Get in touch",
+            email: "info@likodevelopment.com",
+            socials: [
+                {
+                    label: "Liko Development on LinkedIn",
+                    href: "https://www.linkedin.com/in/linus-kohler",
+                    icon: "linkedin",
+                },
+            ],
+            copyright: "© 2026 Liko Development",
+            animated: true,
+        },
+        scrollTop: {},
         title: "Welcome to Liko",
         subtitle: "Discover curated experiences",
         description:

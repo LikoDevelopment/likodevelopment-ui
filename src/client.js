@@ -7,3 +7,6 @@ export { LikoFlipCard } from "./components/molecules/flip-card.element.js";
 export { LikoFilterBar } from "./components/molecules/filter-bar.element.js";
 export { LikoCardFilter } from "./components/organisms/card-filter.element.js";
 export { LikoCardStack } from "./components/organisms/card-stack.element.js";
+export { LikoScrollTop } from "./components/organisms/scroll-top.element.js";
+export { LikoSiteFooter } from "./components/organisms/site-footer.element.js";
+export { LikoSiteHeader } from "./components/organisms/site-header.element.js";

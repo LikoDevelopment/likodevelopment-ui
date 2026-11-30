@@ -2,9 +2,15 @@ import { html, toRenderer } from "../../core/html.js";
 import { cardFilterTemplate } from "../organisms/card-filter.js";
 import { cardStackTemplate } from "../organisms/card-stack.js";
 import { flipCardGridTemplate } from "../organisms/flip-card-grid.js";
+import { scrollTopTemplate } from "../organisms/scroll-top.js";
+import { siteFooterTemplate } from "../organisms/site-footer.js";
+import { siteHeaderTemplate } from "../organisms/site-header.js";
 
 /**
  * @typedef {object} HomePageProps
+ * @property {import("../organisms/site-header.js").SiteHeaderProps} [header] Site header above the content.
+ * @property {import("../organisms/site-footer.js").SiteFooterProps} [footer] Site footer below the content.
+ * @property {import("../organisms/scroll-top.js").ScrollTopProps | boolean} [scrollTop] Back to top button. `true` uses the defaults.
  * @property {string} [title]
  * @property {string} [subtitle]
  * @property {string} [description]
@@ -20,6 +26,9 @@ import { flipCardGridTemplate } from "../organisms/flip-card-grid.js";
 
 /** @param {HomePageProps} props */
 export const homePageTemplate = ({
+    header,
+    footer,
+    scrollTop,
     title,
     subtitle,
     description,
@@ -61,8 +70,15 @@ export const homePageTemplate = ({
               </section>`
             : "";
 
-    return html`<div class="mx-auto max-w-6xl px-6 py-12">${hero}${filter}${bottom}</div>`;
+    return html`${header ? siteHeaderTemplate(header) : ""}
+        <main class="mx-auto max-w-6xl px-6 py-12">${hero}${filter}${bottom}</main>
+        ${
+            footer ? siteFooterTemplate(footer) : ""
+        }${scrollTop ? scrollTopTemplate(scrollTop === true ? {} : scrollTop) : ""}`;
 };
 
-/** Renders the home page: intro with card stack, filterable cards and a flip card grid. */
+/**
+ * Renders the home page: optional site header, intro with card stack, filterable cards,
+ * a flip card grid, and an optional site footer and back to top button.
+ */
 export const renderHomePage = toRenderer(homePageTemplate);

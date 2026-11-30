@@ -21,6 +21,9 @@ export { renderCardFilter } from "./components/organisms/card-filter.js";
 export { renderCardGrid } from "./components/organisms/card-grid.js";
 export { renderCardStack } from "./components/organisms/card-stack.js";
 export { renderFlipCardGrid } from "./components/organisms/flip-card-grid.js";
+export { renderScrollTop } from "./components/organisms/scroll-top.js";
+export { renderSiteFooter } from "./components/organisms/site-footer.js";
+export { renderSiteHeader } from "./components/organisms/site-header.js";
 
 // Pages
 export { renderCardGridPage } from "./components/pages/card-grid-page.js";

@@ -5,7 +5,16 @@ import { renderTag } from "../../src/components/atoms/tag.js";
 import { storyCases } from "../support/stories.js";
 
 const cases = storyCases();
-const TAGS = ["liko-tag", "liko-flip-card", "liko-filter-bar", "liko-card-filter", "liko-card-stack"];
+const TAGS = [
+    "liko-tag",
+    "liko-flip-card",
+    "liko-filter-bar",
+    "liko-card-filter",
+    "liko-card-stack",
+    "liko-scroll-top",
+    "liko-site-footer",
+    "liko-site-header",
+];
 
 /**
  * Serialises markup the way the browser parses it, without upgrading custom elements:

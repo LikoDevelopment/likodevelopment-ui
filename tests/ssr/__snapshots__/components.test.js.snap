@@ -1225,7 +1225,7 @@ exports[`server rendering > Organisms/FlipCardGrid/Default renders valid markup 
 "<div class="flex flex-col gap-6">
               <span class="block text-center text-2xl font-semibold text-text">Our Process</span>
               <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-                  <liko-flip-card class="group block h-full h-60 md:h-80" 
+                  <liko-flip-card class="group block h-60 md:h-80" 
         ><div class="h-full perspective-[800px]">
             <div
                 class="relative h-full transition-transform duration-500 ease-in-out transform-3d group-data-flipped:rotate-y-180"
@@ -1280,7 +1280,7 @@ exports[`server rendering > Organisms/FlipCardGrid/Default renders valid markup 
                 </div>
             </div>
         </div></liko-flip-card
-    ><liko-flip-card class="group block h-full h-60 md:h-80" 
+    ><liko-flip-card class="group block h-60 md:h-80" 
         ><div class="h-full perspective-[800px]">
             <div
                 class="relative h-full transition-transform duration-500 ease-in-out transform-3d group-data-flipped:rotate-y-180"
@@ -1335,7 +1335,7 @@ exports[`server rendering > Organisms/FlipCardGrid/Default renders valid markup 
                 </div>
             </div>
         </div></liko-flip-card
-    ><liko-flip-card class="group block h-full h-60 md:h-80" 
+    ><liko-flip-card class="group block h-60 md:h-80" 
         ><div class="h-full perspective-[800px]">
             <div
                 class="relative h-full transition-transform duration-500 ease-in-out transform-3d group-data-flipped:rotate-y-180"
@@ -1390,7 +1390,7 @@ exports[`server rendering > Organisms/FlipCardGrid/Default renders valid markup 
                 </div>
             </div>
         </div></liko-flip-card
-    ><liko-flip-card class="group block h-full h-60 md:h-80" 
+    ><liko-flip-card class="group block h-60 md:h-80" 
         ><div class="h-full perspective-[800px]">
             <div
                 class="relative h-full transition-transform duration-500 ease-in-out transform-3d group-data-flipped:rotate-y-180"
@@ -1454,7 +1454,7 @@ exports[`server rendering > Organisms/FlipCardGrid/TwoCards renders valid markup
 "<div class="flex flex-col gap-6">
               <span class="block text-center text-2xl font-semibold text-text">Key Features</span>
               <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-                  <liko-flip-card class="group block h-full h-60 md:h-80" 
+                  <liko-flip-card class="group block h-60 md:h-80" 
         ><div class="h-full perspective-[800px]">
             <div
                 class="relative h-full transition-transform duration-500 ease-in-out transform-3d group-data-flipped:rotate-y-180"
@@ -1509,7 +1509,7 @@ exports[`server rendering > Organisms/FlipCardGrid/TwoCards renders valid markup
                 </div>
             </div>
         </div></liko-flip-card
-    ><liko-flip-card class="group block h-full h-60 md:h-80" 
+    ><liko-flip-card class="group block h-60 md:h-80" 
         ><div class="h-full perspective-[800px]">
             <div
                 class="relative h-full transition-transform duration-500 ease-in-out transform-3d group-data-flipped:rotate-y-180"
@@ -1573,7 +1573,7 @@ exports[`server rendering > Organisms/FlipCardGrid/WithoutHeading renders valid 
 "<div class="flex flex-col gap-6">
               
               <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-                  <liko-flip-card class="group block h-full h-60 md:h-80" 
+                  <liko-flip-card class="group block h-60 md:h-80" 
         ><div class="h-full perspective-[800px]">
             <div
                 class="relative h-full transition-transform duration-500 ease-in-out transform-3d group-data-flipped:rotate-y-180"
@@ -1628,7 +1628,7 @@ exports[`server rendering > Organisms/FlipCardGrid/WithoutHeading renders valid 
                 </div>
             </div>
         </div></liko-flip-card
-    ><liko-flip-card class="group block h-full h-60 md:h-80" 
+    ><liko-flip-card class="group block h-60 md:h-80" 
         ><div class="h-full perspective-[800px]">
             <div
                 class="relative h-full transition-transform duration-500 ease-in-out transform-3d group-data-flipped:rotate-y-180"
@@ -1683,7 +1683,7 @@ exports[`server rendering > Organisms/FlipCardGrid/WithoutHeading renders valid 
                 </div>
             </div>
         </div></liko-flip-card
-    ><liko-flip-card class="group block h-full h-60 md:h-80" 
+    ><liko-flip-card class="group block h-60 md:h-80" 
         ><div class="h-full perspective-[800px]">
             <div
                 class="relative h-full transition-transform duration-500 ease-in-out transform-3d group-data-flipped:rotate-y-180"
@@ -1738,7 +1738,7 @@ exports[`server rendering > Organisms/FlipCardGrid/WithoutHeading renders valid 
                 </div>
             </div>
         </div></liko-flip-card
-    ><liko-flip-card class="group block h-full h-60 md:h-80" 
+    ><liko-flip-card class="group block h-60 md:h-80" 
         ><div class="h-full perspective-[800px]">
             <div
                 class="relative h-full transition-transform duration-500 ease-in-out transform-3d group-data-flipped:rotate-y-180"
@@ -1798,6 +1798,213 @@ exports[`server rendering > Organisms/FlipCardGrid/WithoutHeading renders valid 
           </div>"
 `;
 
+exports[`server rendering > Organisms/ScrollTop/Default renders valid markup 1`] = `
+"<liko-scroll-top
+        ><button
+            type="button"
+            data-scroll-top
+            aria-label="Back to top"
+            class="slide-hover invisible fixed right-6 bottom-6 z-50 flex h-12 w-12 cursor-pointer items-center justify-center rounded-full border-0 bg-foreground-80 text-white opacity-0 shadow-lg transition-[opacity,visibility] duration-300 [--slide-hover-bg:var(--color-accent-60)] data-visible:visible data-visible:opacity-100"
+        >
+            <svg
+        width="22"
+        height="22"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+        focusable="false"
+    >
+        <path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path>
+    </svg>
+        </button></liko-scroll-top
+    >"
+`;
+
+exports[`server rendering > Organisms/SiteFooter/CopyrightOnly renders valid markup 1`] = `
+"<footer class="mx-auto max-w-6xl px-6 pt-6 pb-12 text-sm text-foreground-100"
+        ><p class="m-0 text-xs text-foreground-80">© 2026 Liko Development</p></footer
+    >"
+`;
+
+exports[`server rendering > Organisms/SiteFooter/Default renders valid markup 1`] = `
+"<liko-site-footer class="block"><footer class="mx-auto max-w-6xl px-6 pt-6 pb-12 text-sm text-foreground-100"
+        ><div class="mb-6">
+                  <div aria-hidden="true" data-wave class="@container relative h-6 overflow-hidden">
+                      <div class="absolute inset-0 signal">
+                          <div class="absolute inset-x-0 top-[11.5px] h-px bg-foreground-20 signal-line"></div>
+                          <svg
+    class="absolute top-0 left-0 signal-wave h-6 w-[120px] text-foreground-100"
+    viewBox="0 0 120 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="1.5"
+    stroke-linecap="butt"
+    stroke-linejoin="miter"
+    stroke-miterlimit="8"
+>
+    <path d="M0.0 12.0L6.7 12.4L13.3 9.4L20.0 16.3L26.7 10.6L33.3 14.0L40.0 8.8L46.7 15.5L53.3 3.0L60.0 13.7L66.7 2.7L73.3 20.8L80.0 9.1L86.7 19.6L93.3 10.1L100.0 16.1L106.7 9.2L113.3 12.2L120.0 12.0">
+        <animate
+            attributeName="d"
+            values="M0.0 12.0L6.7 12.4L13.3 9.4L20.0 16.3L26.7 10.6L33.3 14.0L40.0 8.8L46.7 15.5L53.3 3.0L60.0 13.7L66.7 2.7L73.3 20.8L80.0 9.1L86.7 19.6L93.3 10.1L100.0 16.1L106.7 9.2L113.3 12.2L120.0 12.0;M0.0 12.0L6.7 13.1L13.3 11.1L20.0 13.2L26.7 6.0L33.3 19.2L40.0 4.6L46.7 20.3L53.3 8.6L60.0 22.9L66.7 8.8L73.3 14.9L80.0 4.2L86.7 13.6L93.3 6.4L100.0 13.4L106.7 11.3L113.3 13.3L120.0 12.0"
+            calcMode="discrete"
+            dur="0.2s"
+            repeatDur="1.5s"
+            begin="indefinite"
+        />
+    </path>
+</svg>
+                      </div>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-x-6 gap-y-2 pt-2">
+                      <h2 class="m-0 text-lg text-foreground-100">Get in touch</h2>
+                      <a
+                                  href="https://www.linkedin.com/in/linus-kohler"
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  aria-label="Liko Development on LinkedIn"
+                                  class="text-inherit"
+                                  ><svg
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+        focusable="false"
+    >
+        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4V8h4"></path><path d="M2 9h4v12H2V9Z"></path><path d="M6 4a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"></path>
+    </svg></a
+                              >
+                      <a href="mailto:info@likodevelopment.com" class="text-inherit">info@likodevelopment.com</a>
+                  </div>
+              </div><p class="m-0 text-xs text-foreground-80">© 2026 Liko Development</p></footer
+    ></liko-site-footer>"
+`;
+
+exports[`server rendering > Organisms/SiteFooter/Static renders valid markup 1`] = `
+"<footer class="mx-auto max-w-6xl px-6 pt-6 pb-12 text-sm text-foreground-100"
+        ><div class="mb-6">
+                  <div aria-hidden="true" data-wave class="@container relative h-6 overflow-hidden">
+                      <div class="absolute inset-0 signal">
+                          <div class="absolute inset-x-0 top-[11.5px] h-px bg-foreground-20 signal-line"></div>
+                          
+                      </div>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-x-6 gap-y-2 pt-2">
+                      <h2 class="m-0 text-lg text-foreground-100">Get in touch</h2>
+                      <a
+                                  href="https://www.linkedin.com/in/linus-kohler"
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  aria-label="Liko Development on LinkedIn"
+                                  class="text-inherit"
+                                  ><svg
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+        focusable="false"
+    >
+        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4V8h4"></path><path d="M2 9h4v12H2V9Z"></path><path d="M6 4a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"></path>
+    </svg></a
+                              >
+                      <a href="mailto:info@likodevelopment.com" class="text-inherit">info@likodevelopment.com</a>
+                  </div>
+              </div><p class="m-0 text-xs text-foreground-80">© 2026 Liko Development</p></footer
+    >"
+`;
+
+exports[`server rendering > Organisms/SiteHeader/Default renders valid markup 1`] = `
+"<liko-site-header class="group block"
+        ><header class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-8 gap-y-2 p-6">
+            <a href="/" class="block min-w-0 flex-1 no-underline sm:flex-none"
+                ><img
+                    src="https://placehold.co/286x28/151414/ffffff?text=Liko+Development"
+                    
+                    alt="Liko Development"
+                    class="block h-auto max-w-full"
+            /></a>
+            <button
+                type="button"
+                class="slide-hover shrink-0 cursor-pointer border-0 bg-transparent p-2 text-text [--slide-hover-bg:var(--color-background-80)] sm:hidden"
+                aria-expanded="false"
+                aria-controls="site-nav"
+                aria-label="Menu"
+                data-menu-toggle
+            >
+                <span class="group-data-open:hidden"><svg
+        width="26"
+        height="26"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+        focusable="false"
+    >
+        <path d="M4 6h16"></path><path d="M4 12h16"></path><path d="M4 18h16"></path>
+    </svg></span>
+                <span class="hidden group-data-open:inline"><svg
+        width="26"
+        height="26"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+        focusable="false"
+    >
+        <path d="M18 6 6 18"></path><path d="m6 6 12 12"></path>
+    </svg></span>
+            </button>
+            <nav
+                id="site-nav"
+                aria-label="Main"
+                class="hidden basis-full flex-col gap-1 font-heading text-lg group-data-open:flex sm:flex sm:basis-auto sm:flex-row sm:items-center sm:gap-6"
+                data-menu
+            >
+                <a
+                            href="/#about"
+                            class="marker-underline block w-fit py-2 text-foreground-100 no-underline [--marker-color:var(--color-background-60)] [--marker-offset:0.5rem] [--marker-text-stroke:0.5px] hover:text-foreground-100 sm:inline-block sm:py-0 sm:[--marker-offset:0px]"
+                             aria-current="page"
+                            >About</a
+                        ><a
+                            href="/#projects"
+                            class="marker-underline block w-fit py-2 text-foreground-100 no-underline [--marker-color:var(--color-background-60)] [--marker-offset:0.5rem] [--marker-text-stroke:0.5px] hover:text-foreground-100 sm:inline-block sm:py-0 sm:[--marker-offset:0px]"
+                            
+                            >Projects</a
+                        ><a
+                            href="/#blog"
+                            class="marker-underline block w-fit py-2 text-foreground-100 no-underline [--marker-color:var(--color-background-60)] [--marker-offset:0.5rem] [--marker-text-stroke:0.5px] hover:text-foreground-100 sm:inline-block sm:py-0 sm:[--marker-offset:0px]"
+                            
+                            >Blog</a
+                        ><a
+                            href="/#principles"
+                            class="marker-underline block w-fit py-2 text-foreground-100 no-underline [--marker-color:var(--color-background-60)] [--marker-offset:0.5rem] [--marker-text-stroke:0.5px] hover:text-foreground-100 sm:inline-block sm:py-0 sm:[--marker-offset:0px]"
+                            
+                            >Principles</a
+                        >
+            </nav>
+        </header></liko-site-header
+    >"
+`;
+
 exports[`server rendering > Pages/CardGridPage/Default renders valid markup 1`] = `
 "<div class="mx-auto max-w-6xl px-6 py-12">
         <h1>Our Destinations</h1><h2>Handpicked experiences for you</h2><p>Browse our curated collection of unique travel destinations. Each one has been carefully selected to offer you an unforgettable experience.</p>
@@ -1847,7 +2054,83 @@ exports[`server rendering > Pages/CardGridPage/Default renders valid markup 1`] 
 `;
 
 exports[`server rendering > Pages/HomePage/Default renders valid markup 1`] = `
-"<div class="mx-auto max-w-6xl px-6 py-12"><div class="flex flex-col gap-10 lg:flex-row lg:items-center lg:gap-16">
+"<liko-site-header class="group block"
+        ><header class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-8 gap-y-2 p-6">
+            <a href="/" class="block min-w-0 flex-1 no-underline sm:flex-none"
+                ><img
+                    src="https://placehold.co/286x28/151414/ffffff?text=Liko+Development"
+                    
+                    alt="Liko Development"
+                    class="block h-auto max-w-full"
+            /></a>
+            <button
+                type="button"
+                class="slide-hover shrink-0 cursor-pointer border-0 bg-transparent p-2 text-text [--slide-hover-bg:var(--color-background-80)] sm:hidden"
+                aria-expanded="false"
+                aria-controls="site-nav"
+                aria-label="Menu"
+                data-menu-toggle
+            >
+                <span class="group-data-open:hidden"><svg
+        width="26"
+        height="26"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+        focusable="false"
+    >
+        <path d="M4 6h16"></path><path d="M4 12h16"></path><path d="M4 18h16"></path>
+    </svg></span>
+                <span class="hidden group-data-open:inline"><svg
+        width="26"
+        height="26"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+        focusable="false"
+    >
+        <path d="M18 6 6 18"></path><path d="m6 6 12 12"></path>
+    </svg></span>
+            </button>
+            <nav
+                id="site-nav"
+                aria-label="Main"
+                class="hidden basis-full flex-col gap-1 font-heading text-lg group-data-open:flex sm:flex sm:basis-auto sm:flex-row sm:items-center sm:gap-6"
+                data-menu
+            >
+                <a
+                            href="/#about"
+                            class="marker-underline block w-fit py-2 text-foreground-100 no-underline [--marker-color:var(--color-background-60)] [--marker-offset:0.5rem] [--marker-text-stroke:0.5px] hover:text-foreground-100 sm:inline-block sm:py-0 sm:[--marker-offset:0px]"
+                             aria-current="page"
+                            >About</a
+                        ><a
+                            href="/#projects"
+                            class="marker-underline block w-fit py-2 text-foreground-100 no-underline [--marker-color:var(--color-background-60)] [--marker-offset:0.5rem] [--marker-text-stroke:0.5px] hover:text-foreground-100 sm:inline-block sm:py-0 sm:[--marker-offset:0px]"
+                            
+                            >Projects</a
+                        ><a
+                            href="/#blog"
+                            class="marker-underline block w-fit py-2 text-foreground-100 no-underline [--marker-color:var(--color-background-60)] [--marker-offset:0.5rem] [--marker-text-stroke:0.5px] hover:text-foreground-100 sm:inline-block sm:py-0 sm:[--marker-offset:0px]"
+                            
+                            >Blog</a
+                        ><a
+                            href="/#principles"
+                            class="marker-underline block w-fit py-2 text-foreground-100 no-underline [--marker-color:var(--color-background-60)] [--marker-offset:0.5rem] [--marker-text-stroke:0.5px] hover:text-foreground-100 sm:inline-block sm:py-0 sm:[--marker-offset:0px]"
+                            
+                            >Principles</a
+                        >
+            </nav>
+        </header></liko-site-header
+    >
+        <main class="mx-auto max-w-6xl px-6 py-12"><div class="flex flex-col gap-10 lg:flex-row lg:items-center lg:gap-16">
         <div class="flex-1">
             <h1>Welcome to Liko</h1><h2>Discover curated experiences</h2><p>At Liko, we believe that every journey begins with a single moment of inspiration. Our platform brings together the finest destinations, activities, and stories from around the world — each one handpicked for those who seek something truly extraordinary. Whether you are drawn to the quiet majesty of snow-capped mountain peaks, the rhythmic calm of ocean waves at sunset, or the vibrant energy of a bustling city at night, we have something waiting for you.</p><p>Our team of passionate travelers and local experts works tirelessly to uncover hidden gems and craft experiences that go beyond the ordinary. From immersive cultural encounters to adrenaline-fueled adventures, every recommendation is rooted in authenticity and a deep respect for the places and people that make travel meaningful. We invite you to explore, dream, and plan your next unforgettable chapter with us. The world is vast, and the possibilities are endless — let Liko be your guide to discovering it all.</p>
         </div>
@@ -2047,7 +2330,7 @@ exports[`server rendering > Pages/HomePage/Default renders valid markup 1`] = `
                   <h2>A Glimpse Into the Future</h2><p>We are constantly evolving and expanding our horizons. Here are some hints about what is coming next — new destinations, innovative features, and experiences that will redefine the way you travel.</p><div class="flex flex-col gap-6">
               
               <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-                  <liko-flip-card class="group block h-full h-60 md:h-80" 
+                  <liko-flip-card class="group block h-60 md:h-80" 
         ><div class="h-full perspective-[800px]">
             <div
                 class="relative h-full transition-transform duration-500 ease-in-out transform-3d group-data-flipped:rotate-y-180"
@@ -2102,7 +2385,7 @@ exports[`server rendering > Pages/HomePage/Default renders valid markup 1`] = `
                 </div>
             </div>
         </div></liko-flip-card
-    ><liko-flip-card class="group block h-full h-60 md:h-80" 
+    ><liko-flip-card class="group block h-60 md:h-80" 
         ><div class="h-full perspective-[800px]">
             <div
                 class="relative h-full transition-transform duration-500 ease-in-out transform-3d group-data-flipped:rotate-y-180"
@@ -2157,7 +2440,7 @@ exports[`server rendering > Pages/HomePage/Default renders valid markup 1`] = `
                 </div>
             </div>
         </div></liko-flip-card
-    ><liko-flip-card class="group block h-full h-60 md:h-80" 
+    ><liko-flip-card class="group block h-60 md:h-80" 
         ><div class="h-full perspective-[800px]">
             <div
                 class="relative h-full transition-transform duration-500 ease-in-out transform-3d group-data-flipped:rotate-y-180"
@@ -2212,7 +2495,7 @@ exports[`server rendering > Pages/HomePage/Default renders valid markup 1`] = `
                 </div>
             </div>
         </div></liko-flip-card
-    ><liko-flip-card class="group block h-full h-60 md:h-80" 
+    ><liko-flip-card class="group block h-60 md:h-80" 
         ><div class="h-full perspective-[800px]">
             <div
                 class="relative h-full transition-transform duration-500 ease-in-out transform-3d group-data-flipped:rotate-y-180"
@@ -2270,7 +2553,84 @@ exports[`server rendering > Pages/HomePage/Default renders valid markup 1`] = `
     >
               </div>
           </div>
-              </section></div>"
+              </section></main>
+        <liko-site-footer class="block"><footer class="mx-auto max-w-6xl px-6 pt-6 pb-12 text-sm text-foreground-100"
+        ><div class="mb-6">
+                  <div aria-hidden="true" data-wave class="@container relative h-6 overflow-hidden">
+                      <div class="absolute inset-0 signal">
+                          <div class="absolute inset-x-0 top-[11.5px] h-px bg-foreground-20 signal-line"></div>
+                          <svg
+    class="absolute top-0 left-0 signal-wave h-6 w-[120px] text-foreground-100"
+    viewBox="0 0 120 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="1.5"
+    stroke-linecap="butt"
+    stroke-linejoin="miter"
+    stroke-miterlimit="8"
+>
+    <path d="M0.0 12.0L6.7 12.4L13.3 9.4L20.0 16.3L26.7 10.6L33.3 14.0L40.0 8.8L46.7 15.5L53.3 3.0L60.0 13.7L66.7 2.7L73.3 20.8L80.0 9.1L86.7 19.6L93.3 10.1L100.0 16.1L106.7 9.2L113.3 12.2L120.0 12.0">
+        <animate
+            attributeName="d"
+            values="M0.0 12.0L6.7 12.4L13.3 9.4L20.0 16.3L26.7 10.6L33.3 14.0L40.0 8.8L46.7 15.5L53.3 3.0L60.0 13.7L66.7 2.7L73.3 20.8L80.0 9.1L86.7 19.6L93.3 10.1L100.0 16.1L106.7 9.2L113.3 12.2L120.0 12.0;M0.0 12.0L6.7 13.1L13.3 11.1L20.0 13.2L26.7 6.0L33.3 19.2L40.0 4.6L46.7 20.3L53.3 8.6L60.0 22.9L66.7 8.8L73.3 14.9L80.0 4.2L86.7 13.6L93.3 6.4L100.0 13.4L106.7 11.3L113.3 13.3L120.0 12.0"
+            calcMode="discrete"
+            dur="0.2s"
+            repeatDur="1.5s"
+            begin="indefinite"
+        />
+    </path>
+</svg>
+                      </div>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-x-6 gap-y-2 pt-2">
+                      <h2 class="m-0 text-lg text-foreground-100">Get in touch</h2>
+                      <a
+                                  href="https://www.linkedin.com/in/linus-kohler"
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  aria-label="Liko Development on LinkedIn"
+                                  class="text-inherit"
+                                  ><svg
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+        focusable="false"
+    >
+        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4V8h4"></path><path d="M2 9h4v12H2V9Z"></path><path d="M6 4a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"></path>
+    </svg></a
+                              >
+                      <a href="mailto:info@likodevelopment.com" class="text-inherit">info@likodevelopment.com</a>
+                  </div>
+              </div><p class="m-0 text-xs text-foreground-80">© 2026 Liko Development</p></footer
+    ></liko-site-footer><liko-scroll-top
+        ><button
+            type="button"
+            data-scroll-top
+            aria-label="Back to top"
+            class="slide-hover invisible fixed right-6 bottom-6 z-50 flex h-12 w-12 cursor-pointer items-center justify-center rounded-full border-0 bg-foreground-80 text-white opacity-0 shadow-lg transition-[opacity,visibility] duration-300 [--slide-hover-bg:var(--color-accent-60)] data-visible:visible data-visible:opacity-100"
+        >
+            <svg
+        width="22"
+        height="22"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+        focusable="false"
+    >
+        <path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path>
+    </svg>
+        </button></liko-scroll-top
+    >"
 `;
 
 exports[`server rendering > Pages/ProjectDetail/Default renders valid markup 1`] = `
