@@ -14,7 +14,7 @@ const FLIP_BUTTON = tw`slide-hover flex h-10 w-10 shrink-0 cursor-pointer items-
 
 /** @param {FlipCardProps} props */
 export const flipCardTemplate = ({ heading, text, flipped = false, className }) =>
-    html`<liko-flip-card class="${cx(tw`group block h-full`, className)}" ${attr("data-flipped", flipped)}
+    html`<liko-flip-card class="${cx(tw`group block`, className ?? tw`h-full`)}" ${attr("data-flipped", flipped)}
         ><div class="h-full perspective-[800px]">
             <div
                 class="relative h-full transition-transform duration-500 ease-in-out transform-3d group-data-flipped:rotate-y-180"
