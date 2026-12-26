@@ -16,6 +16,8 @@ export default {
         buttonLabel: { control: "text" },
         buttonUrl: { control: "text" },
         cards: { control: "object" },
+        pageSize: { control: { type: "number", min: 1 } },
+        mobilePageSize: { control: { type: "number", min: 1 } },
     },
     args: { onButtonClick: fn() },
 };

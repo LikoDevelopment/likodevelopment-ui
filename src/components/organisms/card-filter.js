@@ -8,6 +8,8 @@ import { cardGridTemplate } from "./card-grid.js";
  * @typedef {object} CardFilterProps
  * @property {string} [filterLabel]
  * @property {CardProps[]} [cards] The filter tags are collected from the cards' tags.
+ * @property {number} [pageSize] Cards per page, see `renderCardGrid()`.
+ * @property {number} [mobilePageSize] Cards shown at first on phones, see `renderCardGrid()`.
  */
 
 /**
@@ -18,9 +20,9 @@ export const collectTags = (cards) =>
     [...new Set(cards.flatMap((card) => (card.tags || []).map((tag) => tag.label)))].sort();
 
 /** @param {CardFilterProps} props */
-export const cardFilterTemplate = ({ filterLabel, cards = [] }) =>
+export const cardFilterTemplate = ({ filterLabel, cards = [], pageSize, mobilePageSize }) =>
     html`<liko-card-filter class="block"
-        >${filterBarTemplate({ label: filterLabel, tags: collectTags(cards) })}${cardGridTemplate({ cards, className: "mt-6", filterable: true })}</liko-card-filter
+        >${filterBarTemplate({ label: filterLabel, tags: collectTags(cards) })}${cardGridTemplate({ cards, pageSize, mobilePageSize, className: "mt-6", filterable: true })}</liko-card-filter
     >`;
 
 /**

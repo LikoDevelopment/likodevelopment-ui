@@ -37,6 +37,15 @@ describe("server rendering", () => {
         expect(server.renderPagination({ total: 1 })).toBe("");
     });
 
+    it("forwards the page sizes to the card grid", () => {
+        const cards = Array.from({ length: 5 }, (_, index) => ({ heading: `Card ${index}` }));
+        for (const render of [server.renderCardFilter, server.renderCardGridPage]) {
+            const markup = render({ cards, pageSize: 4, mobilePageSize: 2 });
+            expect(markup).toContain('data-page-size="4"');
+            expect(markup).toContain('data-mobile-page-size="2"');
+        }
+    });
+
     it("escapes content from the CMS", () => {
         const markup = server.renderCard({
             heading: "<img src=x onerror=alert(1)>",
