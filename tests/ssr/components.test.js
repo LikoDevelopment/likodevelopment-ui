@@ -46,6 +46,25 @@ describe("server rendering", () => {
         }
     });
 
+    it("falls back to valid pages for invalid numbers", () => {
+        const cards = Array.from({ length: 8 }, (_, index) => ({ heading: `Card ${index}` }));
+        const fallback = server.renderCardGrid({ cards });
+        for (const size of [0, -1, NaN]) {
+            expect(server.renderCardGrid({ cards, pageSize: size, mobilePageSize: size })).toBe(fallback);
+        }
+        expect(server.renderPagination({ total: NaN })).toBe("");
+        expect(server.renderPagination({ total: 3, index: 9 })).toBe(server.renderPagination({ total: 3, index: 2 }));
+        expect(server.renderPagination({ total: 3, index: -1 })).toBe(server.renderPagination({ total: 3 }));
+    });
+
+    it("only offers post teaser links that work", () => {
+        const row = server.renderPostTeaser({ text: "No heading", buttonUrl: "/post" });
+        expect(row).not.toContain("slide-hover");
+        expect(row).not.toContain("<svg");
+        expect(server.renderPostTeaser({ featured: true, heading: "Draft" })).not.toContain("<button");
+        expect(server.renderPostTeaser({ featured: true, buttonUrl: "/post", buttonLabel: "" })).toContain("Read post");
+    });
+
     it("escapes content from the CMS", () => {
         const markup = server.renderCard({
             heading: "<img src=x onerror=alert(1)>",

@@ -23,7 +23,7 @@ export class LikoPagination extends LikoElement {
     /** @param {number} index */
     goTo(index) {
         const total = this.total;
-        if (index < 0 || index >= total || index === this.currentIndex) return;
+        if (!Number.isInteger(index) || index < 0 || index >= total || index === this.currentIndex) return;
         this.#update(index, total);
         this.emit("page-change", { index, total });
     }
@@ -45,8 +45,9 @@ export class LikoPagination extends LikoElement {
                 const target = /** @type {Element} */ (event.target);
                 const button = target.closest("button");
                 if (!button) return;
-                if (button.dataset.page) this.goTo(Number(button.dataset.page));
-                else this.goTo(this.currentIndex + (button.hasAttribute("data-page-next") ? 1 : -1));
+                if (button.hasAttribute("data-page")) this.goTo(Number(button.dataset.page));
+                else if (button.hasAttribute("data-page-prev")) this.goTo(this.currentIndex - 1);
+                else if (button.hasAttribute("data-page-next")) this.goTo(this.currentIndex + 1);
                 // A disabled button loses the focus, so hand it to the current page.
                 if (button.disabled) this.#currentButton?.focus({ preventScroll: true });
             },

@@ -1,6 +1,6 @@
 import { attr, html, toRenderer } from "../../core/html.js";
 import { icon } from "../../core/icons.js";
-import { tw } from "../../core/tw.js";
+import { cx, tw } from "../../core/tw.js";
 
 /**
  * @typedef {object} PaginationProps
@@ -14,27 +14,29 @@ const PAGE_BUTTON = tw`slide-hover flex h-10 w-10 cursor-pointer items-center ju
 
 /** @param {PaginationProps} props */
 export const paginationTemplate = ({ total = 0, index = 0, label = "Pagination", className }) => {
-    if (total < 2) return html``;
+    // Also covers NaN, which is neither smaller nor larger than 2.
+    if (!(total >= 2)) return html``;
+    const current = Math.min(Math.max(Math.trunc(index) || 0, 0), Math.floor(total) - 1);
     const pages = Array.from(
-        { length: total },
+        { length: Math.floor(total) },
         (_, page) =>
             html`<button
                 type="button"
                 class="${PAGE_BUTTON}"
                 aria-label="Go to page ${page + 1}"
-                aria-current="${page === index ? "page" : "false"}"
+                aria-current="${page === current ? "page" : "false"}"
                 data-page="${page}"
             >
                 ${page + 1}
             </button>`,
     );
-    return html`<liko-pagination${attr("class", className)}
-        ><nav class="flex flex-wrap items-center justify-center gap-1.5 noscript:hidden" aria-label="${label}">
+    return html`<liko-pagination class="${cx(tw`block noscript:hidden`, className)}"
+        ><nav class="flex flex-wrap items-center justify-center gap-1.5" aria-label="${label}">
             <button
                 type="button"
                 class="${PAGE_BUTTON}"
                 aria-label="Previous page"
-                data-page-prev${attr("disabled", index === 0)}
+                data-page-prev${attr("disabled", current === 0)}
             >
                 ${icon("chevron-left")}
             </button>
@@ -43,7 +45,7 @@ export const paginationTemplate = ({ total = 0, index = 0, label = "Pagination",
                 type="button"
                 class="${PAGE_BUTTON}"
                 aria-label="Next page"
-                data-page-next${attr("disabled", index === total - 1)}
+                data-page-next${attr("disabled", current === pages.length - 1)}
             >
                 ${icon("chevron-right")}
             </button>

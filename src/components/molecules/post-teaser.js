@@ -1,6 +1,6 @@
 import { attr, html, safeUrl, toRenderer } from "../../core/html.js";
 import { icon } from "../../core/icons.js";
-import { tw } from "../../core/tw.js";
+import { cx, tw } from "../../core/tw.js";
 import { buttonTemplate } from "../atoms/button.js";
 import { tagTemplate } from "../atoms/tag.js";
 
@@ -36,17 +36,10 @@ const dateTemplate = ({ date, dateTime }) =>
 
 /** @param {PostProps} props */
 const featuredTemplate = (props) => {
-    const {
-        heading,
-        text,
-        imageSrc,
-        imageAlt = "",
-        buttonLabel = "Read post",
-        buttonUrl,
-        buttonTarget,
-        tags = [],
-    } = props;
-    const title = html`${dateTemplate(props)}${heading ? html`<h3 class="mt-3 mb-0 text-2xl leading-snug lg:text-3xl lg:leading-snug">${heading}</h3>` : ""}`;
+    const { heading, text, imageSrc, imageAlt = "", buttonUrl, buttonTarget, tags = [] } = props;
+    // A linked post always gets a labelled button. Without a link there is only one when a label asks for it.
+    const buttonLabel = props.buttonLabel || (buttonUrl ? "Read post" : "");
+    const title = html`${dateTemplate(props)}${heading ? html`<h3 class="${cx(props.date && "mt-3", tw`mb-0 text-2xl leading-snug lg:text-3xl lg:leading-snug`)}">${heading}</h3>` : ""}`;
 
     // Without an image the title takes its place, so the teaser never looks like something is missing.
     return html`<article
@@ -72,7 +65,7 @@ const featuredTemplate = (props) => {
                           ${tags.map((tag) => tagTemplate({ label: tag.label }))}
                       </div>`
                     : ""
-            }${buttonTemplate({ label: buttonLabel, primary: true, href: buttonUrl, target: buttonTarget, action: buttonUrl ? null : "card-button" })}
+            }${buttonLabel ? buttonTemplate({ label: buttonLabel, primary: true, href: buttonUrl, target: buttonTarget, action: buttonUrl ? null : "card-button" }) : ""}
         </div>
     </article>`;
 };
@@ -80,7 +73,8 @@ const featuredTemplate = (props) => {
 /** @param {PostProps} props */
 const rowTemplate = (props) => {
     const { heading, text, buttonUrl, buttonTarget } = props;
-    const url = safeUrl(buttonUrl);
+    // The link sits on the heading, so a row without one is not clickable.
+    const url = heading ? safeUrl(buttonUrl) : undefined;
     const rel = buttonTarget === "_blank" ? "noopener noreferrer" : null;
     // The link covers the whole row, but only the heading is its accessible name.
     const title = url
@@ -93,10 +87,10 @@ const rowTemplate = (props) => {
         : heading;
 
     return html`<article
-        class="${tw`flex items-center gap-6 border-b border-border px-6 py-6 lg:px-10`} ${url && tw`slide-hover [--slide-hover-bg:var(--color-background-80)]`}"
+        class="${cx(tw`flex items-center gap-6 border-b border-border px-6 py-6 lg:px-10`, url && tw`slide-hover [--slide-hover-bg:var(--color-background-80)]`)}"
     >
         <div class="grid min-w-0 flex-1 gap-2 lg:grid-cols-[10rem_1fr] lg:gap-6">
-            <div class="lg:pt-1.5">${dateTemplate(props)}</div>
+            <div class="max-lg:empty:hidden lg:pt-1.5">${dateTemplate(props)}</div>
             <div>
                 ${heading ? html`<h3 class="mb-1">${title}</h3>` : ""}${
                     text ? html`<p class="mb-0 line-clamp-2 text-sm text-foreground-60">${text}</p>` : ""

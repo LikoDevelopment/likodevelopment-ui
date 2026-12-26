@@ -12,8 +12,8 @@ export default {
         mount(renderCardGrid(args), { "page-change": onPageChange, "show-more": onShowMore }),
     argTypes: {
         cards: { control: "object" },
-        pageSize: { control: "number" },
-        mobilePageSize: { control: "number" },
+        pageSize: { control: { type: "number", min: 1 } },
+        mobilePageSize: { control: { type: "number", min: 1 } },
     },
     args: { onPageChange: fn(), onShowMore: fn() },
 };
@@ -72,11 +72,13 @@ export const ShowMoreOnMobile = {
         // New cards are added below, the focus moves to the first of them.
         await userEvent.click(showMore);
         await expect(headings()).toHaveLength(6);
-        await expect(document.activeElement).toHaveTextContent("City Lights");
+        const firstNew = document.activeElement;
+        await expect(firstNew).toHaveTextContent("City Lights");
         await expect(args.onShowMore.mock.lastCall[0].detail).toEqual({ visible: 6, total: 8 });
 
         await userEvent.click(showMore);
         await expect(headings()).toHaveLength(8);
+        await expect(firstNew).not.toHaveAttribute("tabindex");
         await expect(showMore).not.toBeVisible();
         await expect(canvas.queryByRole("navigation", { name: "Pagination" })).toBeNull();
     },

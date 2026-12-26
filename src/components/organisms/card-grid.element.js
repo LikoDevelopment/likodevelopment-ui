@@ -29,6 +29,7 @@ export class LikoCardGrid extends LikoElement {
         this.#expand(visible);
         // The button moves down or disappears: continue at the first new card, also for screen readers.
         next.tabIndex = -1;
+        next.addEventListener("blur", () => next.removeAttribute("tabindex"), { once: true });
         next.focus({ preventScroll: true });
         this.emit("show-more", { visible, total: cards.length });
     }

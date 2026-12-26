@@ -9,8 +9,8 @@ export default {
     parameters: { liko: { render: renderPagination } },
     render: ({ onPageChange, ...args }) => mount(renderPagination(args), { "page-change": onPageChange }),
     argTypes: {
-        total: { control: "number" },
-        index: { control: "number" },
+        total: { control: { type: "number", min: 0 } },
+        index: { control: { type: "number", min: 0 } },
         label: { control: "text" },
     },
     args: { onPageChange: fn() },
@@ -33,6 +33,11 @@ export const Default = {
         await userEvent.click(next);
         await expect(next).toBeDisabled();
         await expect(canvas.getByRole("button", { name: "Go to page 3" })).toHaveFocus();
+        await expect(args.onPageChange).toHaveBeenCalledTimes(2);
+
+        // Invalid pages are ignored.
+        canvasElement.querySelector("liko-pagination").goTo(NaN);
+        await expect(canvas.getByRole("button", { name: "Go to page 3" })).toHaveAttribute("aria-current", "page");
         await expect(args.onPageChange).toHaveBeenCalledTimes(2);
     },
 };

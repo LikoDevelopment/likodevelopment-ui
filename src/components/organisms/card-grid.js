@@ -15,8 +15,17 @@ import { paginationTemplate } from "../molecules/pagination.js";
  * @property {boolean} [filterable] Internal: marks each card with `data-tags` for the card filter.
  */
 
+/**
+ * A page needs at least one card, anything else falls back to the default.
+ * @param {number | undefined} size
+ * @param {number} fallback
+ */
+const validSize = (size, fallback) => (size && size >= 1 ? Math.floor(size) : fallback);
+
 /** @param {CardGridProps} props */
-export const cardGridTemplate = ({ cards = [], pageSize = 6, mobilePageSize = 3, className, filterable = false }) => {
+export const cardGridTemplate = ({ cards = [], className, filterable = false, ...sizes }) => {
+    const pageSize = validSize(sizes.pageSize, 6);
+    const mobilePageSize = validSize(sizes.mobilePageSize, 3);
     const paginated = cards.length > pageSize;
     const collapsed = cards.length > mobilePageSize;
     const interactive = paginated || collapsed;
@@ -48,7 +57,7 @@ export const cardGridTemplate = ({ cards = [], pageSize = 6, mobilePageSize = 3,
         class="block scroll-mt-6"
         data-page-size="${pageSize}"
         data-mobile-page-size="${mobilePageSize}"
-        >${grid}${showMore}${paginationTemplate({ total: Math.ceil(cards.length / pageSize), className: "mt-8 hidden sm:block" })}</liko-card-grid
+        >${grid}${showMore}${paginationTemplate({ total: Math.ceil(cards.length / pageSize), className: "mt-8 max-sm:hidden" })}</liko-card-grid
     >`;
 };
 

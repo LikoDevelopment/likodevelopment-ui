@@ -350,8 +350,8 @@ exports[`server rendering > Molecules/MetaList/Minimal renders valid markup 1`] 
 `;
 
 exports[`server rendering > Molecules/Pagination/Default renders valid markup 1`] = `
-"<liko-pagination
-        ><nav class="flex flex-wrap items-center justify-center gap-1.5 noscript:hidden" aria-label="Pagination">
+"<liko-pagination class="block noscript:hidden"
+        ><nav class="flex flex-wrap items-center justify-center gap-1.5" aria-label="Pagination">
             <button
                 type="button"
                 class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
@@ -424,8 +424,8 @@ exports[`server rendering > Molecules/Pagination/Default renders valid markup 1`
 `;
 
 exports[`server rendering > Molecules/Pagination/LastPage renders valid markup 1`] = `
-"<liko-pagination
-        ><nav class="flex flex-wrap items-center justify-center gap-1.5 noscript:hidden" aria-label="Pagination">
+"<liko-pagination class="block noscript:hidden"
+        ><nav class="flex flex-wrap items-center justify-center gap-1.5" aria-label="Pagination">
             <button
                 type="button"
                 class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
@@ -518,7 +518,7 @@ exports[`server rendering > Molecules/PostTeaser/Default renders valid markup 1`
         class="flex items-center gap-6 border-b border-border px-6 py-6 lg:px-10 slide-hover [--slide-hover-bg:var(--color-background-80)]"
     >
         <div class="grid min-w-0 flex-1 gap-2 lg:grid-cols-[10rem_1fr] lg:gap-6">
-            <div class="lg:pt-1.5"><time
+            <div class="max-lg:empty:hidden lg:pt-1.5"><time
               class="block text-xs font-semibold tracking-wide text-foreground-60 uppercase"
                datetime="2026-11-12"
               >12 November 2026</time
@@ -605,10 +605,10 @@ exports[`server rendering > Molecules/PostTeaser/FeaturedWithoutImage renders va
 
 exports[`server rendering > Molecules/PostTeaser/WithoutLink renders valid markup 1`] = `
 "<article
-        class="flex items-center gap-6 border-b border-border px-6 py-6 lg:px-10 "
+        class="flex items-center gap-6 border-b border-border px-6 py-6 lg:px-10"
     >
         <div class="grid min-w-0 flex-1 gap-2 lg:grid-cols-[10rem_1fr] lg:gap-6">
-            <div class="lg:pt-1.5"><time
+            <div class="max-lg:empty:hidden lg:pt-1.5"><time
               class="block text-xs font-semibold tracking-wide text-foreground-60 uppercase"
                datetime="2026-08-14"
               >14 August 2026</time
@@ -758,7 +758,7 @@ exports[`server rendering > Organisms/BlogOverview/ThreePosts renders valid mark
         class="flex items-center gap-6 border-b border-border px-6 py-6 lg:px-10 slide-hover [--slide-hover-bg:var(--color-background-80)]"
     >
         <div class="grid min-w-0 flex-1 gap-2 lg:grid-cols-[10rem_1fr] lg:gap-6">
-            <div class="lg:pt-1.5"><time
+            <div class="max-lg:empty:hidden lg:pt-1.5"><time
               class="block text-xs font-semibold tracking-wide text-foreground-60 uppercase"
                datetime="2026-10-28"
               >28 October 2026</time
@@ -790,7 +790,7 @@ exports[`server rendering > Organisms/BlogOverview/ThreePosts renders valid mark
         class="flex items-center gap-6 border-b border-border px-6 py-6 lg:px-10 slide-hover [--slide-hover-bg:var(--color-background-80)]"
     >
         <div class="grid min-w-0 flex-1 gap-2 lg:grid-cols-[10rem_1fr] lg:gap-6">
-            <div class="lg:pt-1.5"><time
+            <div class="max-lg:empty:hidden lg:pt-1.5"><time
               class="block text-xs font-semibold tracking-wide text-foreground-60 uppercase"
                datetime="2026-08-14"
               >14 August 2026</time
@@ -848,7 +848,7 @@ exports[`server rendering > Organisms/BlogOverview/TwoPosts renders valid markup
         class="flex items-center gap-6 border-b border-border px-6 py-6 lg:px-10 slide-hover [--slide-hover-bg:var(--color-background-80)]"
     >
         <div class="grid min-w-0 flex-1 gap-2 lg:grid-cols-[10rem_1fr] lg:gap-6">
-            <div class="lg:pt-1.5"><time
+            <div class="max-lg:empty:hidden lg:pt-1.5"><time
               class="block text-xs font-semibold tracking-wide text-foreground-60 uppercase"
                datetime="2026-08-14"
               >14 August 2026</time
@@ -1159,8 +1159,8 @@ exports[`server rendering > Organisms/CardFilter/Paginated renders valid markup 
     </div>
     </div><div class="mt-8 flex justify-center sm:hidden noscript:hidden" data-show-more>
               <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-background-80 text-text" style="--slide-hover-bg: var(--color-background-60)"  data-action="show-more">Show more</button>
-          </div><liko-pagination class="mt-8 hidden sm:block"
-        ><nav class="flex flex-wrap items-center justify-center gap-1.5 noscript:hidden" aria-label="Pagination">
+          </div><liko-pagination class="block noscript:hidden mt-8 max-sm:hidden"
+        ><nav class="flex flex-wrap items-center justify-center gap-1.5" aria-label="Pagination">
             <button
                 type="button"
                 class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
@@ -1418,8 +1418,8 @@ exports[`server rendering > Organisms/CardFilter/ShowMoreOnMobile renders valid 
     </div>
     </div><div class="mt-8 flex justify-center sm:hidden noscript:hidden" data-show-more>
               <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-background-80 text-text" style="--slide-hover-bg: var(--color-background-60)"  data-action="show-more">Show more</button>
-          </div><liko-pagination class="mt-8 hidden sm:block"
-        ><nav class="flex flex-wrap items-center justify-center gap-1.5 noscript:hidden" aria-label="Pagination">
+          </div><liko-pagination class="block noscript:hidden mt-8 max-sm:hidden"
+        ><nav class="flex flex-wrap items-center justify-center gap-1.5" aria-label="Pagination">
             <button
                 type="button"
                 class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
@@ -1714,8 +1714,8 @@ exports[`server rendering > Organisms/CardGrid/Paginated renders valid markup 1`
     </div>
     </div><div class="mt-8 flex justify-center sm:hidden noscript:hidden" data-show-more>
               <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-background-80 text-text" style="--slide-hover-bg: var(--color-background-60)"  data-action="show-more">Show more</button>
-          </div><liko-pagination class="mt-8 hidden sm:block"
-        ><nav class="flex flex-wrap items-center justify-center gap-1.5 noscript:hidden" aria-label="Pagination">
+          </div><liko-pagination class="block noscript:hidden mt-8 max-sm:hidden"
+        ><nav class="flex flex-wrap items-center justify-center gap-1.5" aria-label="Pagination">
             <button
                 type="button"
                 class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
@@ -1894,8 +1894,8 @@ exports[`server rendering > Organisms/CardGrid/ShowMoreOnMobile renders valid ma
     </div>
     </div><div class="mt-8 flex justify-center sm:hidden noscript:hidden" data-show-more>
               <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-background-80 text-text" style="--slide-hover-bg: var(--color-background-60)"  data-action="show-more">Show more</button>
-          </div><liko-pagination class="mt-8 hidden sm:block"
-        ><nav class="flex flex-wrap items-center justify-center gap-1.5 noscript:hidden" aria-label="Pagination">
+          </div><liko-pagination class="block noscript:hidden mt-8 max-sm:hidden"
+        ><nav class="flex flex-wrap items-center justify-center gap-1.5" aria-label="Pagination">
             <button
                 type="button"
                 class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
