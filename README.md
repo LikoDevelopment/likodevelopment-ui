@@ -96,7 +96,7 @@ Interactive components emit bubbling custom events once the client script is loa
 | `liko-tag`         | `toggle`             | `{ label, active }`                     |
 | `liko-filter-bar`  | `filter-change`      | `{ activeTags }`                        |
 | `liko-card-filter` | `card-filter-change` | `{ activeTags, visible }`, `visible` counts the matches on all pages |
-| `liko-card-grid`   | `page-change`        | `{ index, total }`                      |
+| `liko-pagination`  | `page-change`        | `{ index, total }`                      |
 | `liko-flip-card`   | `flip`               | `{ flipped }`                           |
 | `liko-card-stack`  | `card-change`        | `{ index, total }`                      |
 

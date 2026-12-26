@@ -34,6 +34,7 @@ describe("server rendering", () => {
         expect(server.renderCardStack({ cards: [] })).toBe("");
         expect(server.renderFlipCardGrid({ cards: [] })).toBe("");
         expect(server.renderButtonList({ buttons: [] })).toBe("");
+        expect(server.renderPagination({ total: 1 })).toBe("");
     });
 
     it("escapes content from the CMS", () => {

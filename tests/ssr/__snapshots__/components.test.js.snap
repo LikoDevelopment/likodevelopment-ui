@@ -349,6 +349,170 @@ exports[`server rendering > Molecules/MetaList/Minimal renders valid markup 1`] 
     </dl>"
 `;
 
+exports[`server rendering > Molecules/Pagination/Default renders valid markup 1`] = `
+"<liko-pagination
+        ><nav class="flex flex-wrap items-center justify-center gap-1.5 noscript:hidden" aria-label="Pagination">
+            <button
+                type="button"
+                class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                aria-label="Previous page"
+                data-page-prev disabled
+            >
+                <svg
+        width="18"
+        height="18"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+        focusable="false"
+    >
+        <path d="M15 18l-6-6 6-6"></path>
+    </svg>
+            </button>
+            <button
+                type="button"
+                class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                aria-label="Go to page 1"
+                aria-current="page"
+                data-page="0"
+            >
+                1
+            </button><button
+                type="button"
+                class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                aria-label="Go to page 2"
+                aria-current="false"
+                data-page="1"
+            >
+                2
+            </button><button
+                type="button"
+                class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                aria-label="Go to page 3"
+                aria-current="false"
+                data-page="2"
+            >
+                3
+            </button>
+            <button
+                type="button"
+                class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                aria-label="Next page"
+                data-page-next
+            >
+                <svg
+        width="18"
+        height="18"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+        focusable="false"
+    >
+        <path d="M9 18l6-6-6-6"></path>
+    </svg>
+            </button>
+        </nav></liko-pagination
+    >"
+`;
+
+exports[`server rendering > Molecules/Pagination/LastPage renders valid markup 1`] = `
+"<liko-pagination
+        ><nav class="flex flex-wrap items-center justify-center gap-1.5 noscript:hidden" aria-label="Pagination">
+            <button
+                type="button"
+                class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                aria-label="Previous page"
+                data-page-prev
+            >
+                <svg
+        width="18"
+        height="18"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+        focusable="false"
+    >
+        <path d="M15 18l-6-6 6-6"></path>
+    </svg>
+            </button>
+            <button
+                type="button"
+                class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                aria-label="Go to page 1"
+                aria-current="false"
+                data-page="0"
+            >
+                1
+            </button><button
+                type="button"
+                class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                aria-label="Go to page 2"
+                aria-current="false"
+                data-page="1"
+            >
+                2
+            </button><button
+                type="button"
+                class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                aria-label="Go to page 3"
+                aria-current="false"
+                data-page="2"
+            >
+                3
+            </button><button
+                type="button"
+                class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                aria-label="Go to page 4"
+                aria-current="false"
+                data-page="3"
+            >
+                4
+            </button><button
+                type="button"
+                class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                aria-label="Go to page 5"
+                aria-current="page"
+                data-page="4"
+            >
+                5
+            </button>
+            <button
+                type="button"
+                class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                aria-label="Next page"
+                data-page-next disabled
+            >
+                <svg
+        width="18"
+        height="18"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+        focusable="false"
+    >
+        <path d="M9 18l6-6-6-6"></path>
+    </svg>
+            </button>
+        </nav></liko-pagination
+    >"
+`;
+
 exports[`server rendering > Molecules/PostTeaser/Default renders valid markup 1`] = `
 "<article
         class="flex items-center gap-6 border-b border-border px-6 py-6 lg:px-10 slide-hover [--slide-hover-bg:var(--color-background-80)]"
@@ -983,13 +1147,15 @@ exports[`server rendering > Organisms/CardFilter/Paginated renders valid markup 
                       </div>
         </div>
     </div>
-    </div><nav
-        class="mt-8 flex flex-wrap items-center justify-center gap-1.5 noscript:hidden"
-        aria-label="Pagination"
-        data-pagination
-    >
-        <button type="button" class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]" aria-label="Previous page" data-page-prev disabled>
-            <svg
+    </div><liko-pagination class="mt-8 block"
+        ><nav class="flex flex-wrap items-center justify-center gap-1.5 noscript:hidden" aria-label="Pagination">
+            <button
+                type="button"
+                class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                aria-label="Previous page"
+                data-page-prev disabled
+            >
+                <svg
         width="18"
         height="18"
         viewBox="0 0 24 24"
@@ -1003,34 +1169,39 @@ exports[`server rendering > Organisms/CardFilter/Paginated renders valid markup 
     >
         <path d="M15 18l-6-6 6-6"></path>
     </svg>
-        </button>
-        <button
-                    type="button"
-                    class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
-                    aria-label="Go to page 1"
-                    aria-current="page"
-                    data-page="0"
-                >
-                    1
-                </button><button
-                    type="button"
-                    class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
-                    aria-label="Go to page 2"
-                    aria-current="false"
-                    data-page="1"
-                >
-                    2
-                </button><button
-                    type="button"
-                    class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
-                    aria-label="Go to page 3"
-                    aria-current="false"
-                    data-page="2"
-                >
-                    3
-                </button>
-        <button type="button" class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]" aria-label="Next page" data-page-next>
-            <svg
+            </button>
+            <button
+                type="button"
+                class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                aria-label="Go to page 1"
+                aria-current="page"
+                data-page="0"
+            >
+                1
+            </button><button
+                type="button"
+                class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                aria-label="Go to page 2"
+                aria-current="false"
+                data-page="1"
+            >
+                2
+            </button><button
+                type="button"
+                class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                aria-label="Go to page 3"
+                aria-current="false"
+                data-page="2"
+            >
+                3
+            </button>
+            <button
+                type="button"
+                class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                aria-label="Next page"
+                data-page-next
+            >
+                <svg
         width="18"
         height="18"
         viewBox="0 0 24 24"
@@ -1044,8 +1215,9 @@ exports[`server rendering > Organisms/CardFilter/Paginated renders valid markup 
     >
         <path d="M9 18l6-6-6-6"></path>
     </svg>
-        </button>
-    </nav></liko-card-grid
+            </button>
+        </nav></liko-pagination
+    ></liko-card-grid
     ></liko-card-filter
     >"
 `;
@@ -1266,13 +1438,15 @@ exports[`server rendering > Organisms/CardGrid/Paginated renders valid markup 1`
                       </div>
         </div>
     </div>
-    </div><nav
-        class="mt-8 flex flex-wrap items-center justify-center gap-1.5 noscript:hidden"
-        aria-label="Pagination"
-        data-pagination
-    >
-        <button type="button" class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]" aria-label="Previous page" data-page-prev disabled>
-            <svg
+    </div><liko-pagination class="mt-8 block"
+        ><nav class="flex flex-wrap items-center justify-center gap-1.5 noscript:hidden" aria-label="Pagination">
+            <button
+                type="button"
+                class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                aria-label="Previous page"
+                data-page-prev disabled
+            >
+                <svg
         width="18"
         height="18"
         viewBox="0 0 24 24"
@@ -1286,34 +1460,39 @@ exports[`server rendering > Organisms/CardGrid/Paginated renders valid markup 1`
     >
         <path d="M15 18l-6-6 6-6"></path>
     </svg>
-        </button>
-        <button
-                    type="button"
-                    class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
-                    aria-label="Go to page 1"
-                    aria-current="page"
-                    data-page="0"
-                >
-                    1
-                </button><button
-                    type="button"
-                    class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
-                    aria-label="Go to page 2"
-                    aria-current="false"
-                    data-page="1"
-                >
-                    2
-                </button><button
-                    type="button"
-                    class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
-                    aria-label="Go to page 3"
-                    aria-current="false"
-                    data-page="2"
-                >
-                    3
-                </button>
-        <button type="button" class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]" aria-label="Next page" data-page-next>
-            <svg
+            </button>
+            <button
+                type="button"
+                class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                aria-label="Go to page 1"
+                aria-current="page"
+                data-page="0"
+            >
+                1
+            </button><button
+                type="button"
+                class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                aria-label="Go to page 2"
+                aria-current="false"
+                data-page="1"
+            >
+                2
+            </button><button
+                type="button"
+                class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                aria-label="Go to page 3"
+                aria-current="false"
+                data-page="2"
+            >
+                3
+            </button>
+            <button
+                type="button"
+                class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                aria-label="Next page"
+                data-page-next
+            >
+                <svg
         width="18"
         height="18"
         viewBox="0 0 24 24"
@@ -1327,8 +1506,9 @@ exports[`server rendering > Organisms/CardGrid/Paginated renders valid markup 1`
     >
         <path d="M9 18l6-6-6-6"></path>
     </svg>
-        </button>
-    </nav></liko-card-grid
+            </button>
+        </nav></liko-pagination
+    ></liko-card-grid
     >"
 `;
 

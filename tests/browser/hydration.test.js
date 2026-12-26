@@ -9,6 +9,7 @@ const TAGS = [
     "liko-tag",
     "liko-flip-card",
     "liko-filter-bar",
+    "liko-pagination",
     "liko-card-filter",
     "liko-card-grid",
     "liko-card-stack",

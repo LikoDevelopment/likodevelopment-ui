@@ -15,6 +15,7 @@ export { renderButtonList } from "./components/molecules/button-list.js";
 export { renderCard } from "./components/molecules/card.js";
 export { renderFilterBar } from "./components/molecules/filter-bar.js";
 export { renderMetaList } from "./components/molecules/meta-list.js";
+export { renderPagination } from "./components/molecules/pagination.js";
 export { renderPostTeaser } from "./components/molecules/post-teaser.js";
 
 // Organisms
