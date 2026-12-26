@@ -15,6 +15,8 @@ const preview = {
             test: "error",
             config: {
                 rules: [
+                    // Off by default in axe, but part of WCAG 2.2 AA and of the Lighthouse audit.
+                    { id: "target-size", enabled: true },
                     {
                         id: "color-contrast",
                         selector: "*:not(.slide-hover)",

@@ -2147,8 +2147,8 @@ exports[`server rendering > Organisms/CardStack/Default renders valid markup 1`]
     </div>
             </div></div>
             <div class="flex items-center gap-4">
-                <button type="button" class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35" aria-label="Previous card" data-stack-prev disabled>
-                    <svg
+                  <button type="button" class="slide-hover flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35" aria-label="Previous card" data-stack-prev disabled>
+                      <svg
         width="18"
         height="18"
         viewBox="0 0 24 24"
@@ -2162,45 +2162,40 @@ exports[`server rendering > Organisms/CardStack/Default renders valid markup 1`]
     >
         <path d="M15 18l-6-6 6-6"></path>
     </svg>
-                </button>
-                <div class="flex items-center gap-1.5"><button
+                  </button>
+                  <div class="flex flex-wrap items-center justify-center"><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 1"
                 aria-current="true"
                 data-stack-dot="0"
             ></button><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 2"
                 aria-current="false"
                 data-stack-dot="1"
             ></button><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 3"
                 aria-current="false"
                 data-stack-dot="2"
             ></button><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 4"
                 aria-current="false"
                 data-stack-dot="3"
             ></button><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 5"
                 aria-current="false"
                 data-stack-dot="4"
             ></button></div>
-                <button
-                    type="button"
-                    class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35"
-                    aria-label="Next card"
-                    data-stack-next
-                >
-                    <svg
+                  <button type="button" class="slide-hover flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35" aria-label="Next card" data-stack-next>
+                      <svg
         width="18"
         height="18"
         viewBox="0 0 24 24"
@@ -2214,8 +2209,8 @@ exports[`server rendering > Organisms/CardStack/Default renders valid markup 1`]
     >
         <path d="M9 18l6-6-6-6"></path>
     </svg>
-                </button>
-            </div>
+                  </button>
+              </div>
         </div></liko-card-stack
     >"
 `;
@@ -2264,8 +2259,8 @@ exports[`server rendering > Organisms/CardStack/ImageOnly renders valid markup 1
     </div>
             </div></div>
             <div class="flex items-center gap-4">
-                <button type="button" class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35" aria-label="Previous card" data-stack-prev disabled>
-                    <svg
+                  <button type="button" class="slide-hover flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35" aria-label="Previous card" data-stack-prev disabled>
+                      <svg
         width="18"
         height="18"
         viewBox="0 0 24 24"
@@ -2279,33 +2274,28 @@ exports[`server rendering > Organisms/CardStack/ImageOnly renders valid markup 1
     >
         <path d="M15 18l-6-6 6-6"></path>
     </svg>
-                </button>
-                <div class="flex items-center gap-1.5"><button
+                  </button>
+                  <div class="flex flex-wrap items-center justify-center"><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 1"
                 aria-current="true"
                 data-stack-dot="0"
             ></button><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 2"
                 aria-current="false"
                 data-stack-dot="1"
             ></button><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 3"
                 aria-current="false"
                 data-stack-dot="2"
             ></button></div>
-                <button
-                    type="button"
-                    class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35"
-                    aria-label="Next card"
-                    data-stack-next
-                >
-                    <svg
+                  <button type="button" class="slide-hover flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35" aria-label="Next card" data-stack-next>
+                      <svg
         width="18"
         height="18"
         viewBox="0 0 24 24"
@@ -2319,8 +2309,8 @@ exports[`server rendering > Organisms/CardStack/ImageOnly renders valid markup 1
     >
         <path d="M9 18l6-6-6-6"></path>
     </svg>
-                </button>
-            </div>
+                  </button>
+              </div>
         </div></liko-card-stack
     >"
 `;
@@ -2382,8 +2372,8 @@ exports[`server rendering > Organisms/CardStack/Landscape renders valid markup 1
     </div>
             </div></div>
             <div class="flex items-center gap-4">
-                <button type="button" class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35" aria-label="Previous card" data-stack-prev disabled>
-                    <svg
+                  <button type="button" class="slide-hover flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35" aria-label="Previous card" data-stack-prev disabled>
+                      <svg
         width="18"
         height="18"
         viewBox="0 0 24 24"
@@ -2397,39 +2387,34 @@ exports[`server rendering > Organisms/CardStack/Landscape renders valid markup 1
     >
         <path d="M15 18l-6-6 6-6"></path>
     </svg>
-                </button>
-                <div class="flex items-center gap-1.5"><button
+                  </button>
+                  <div class="flex flex-wrap items-center justify-center"><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 1"
                 aria-current="true"
                 data-stack-dot="0"
             ></button><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 2"
                 aria-current="false"
                 data-stack-dot="1"
             ></button><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 3"
                 aria-current="false"
                 data-stack-dot="2"
             ></button><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 4"
                 aria-current="false"
                 data-stack-dot="3"
             ></button></div>
-                <button
-                    type="button"
-                    class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35"
-                    aria-label="Next card"
-                    data-stack-next
-                >
-                    <svg
+                  <button type="button" class="slide-hover flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35" aria-label="Next card" data-stack-next>
+                      <svg
         width="18"
         height="18"
         viewBox="0 0 24 24"
@@ -2443,8 +2428,30 @@ exports[`server rendering > Organisms/CardStack/Landscape renders valid markup 1
     >
         <path d="M9 18l6-6-6-6"></path>
     </svg>
-                </button>
-            </div>
+                  </button>
+              </div>
+        </div></liko-card-stack
+    >"
+`;
+
+exports[`server rendering > Organisms/CardStack/SingleCard renders valid markup 1`] = `
+"<liko-card-stack class="block" data-orientation="portrait"
+        ><div class="flex flex-col items-center gap-6">
+            <div class="relative w-full touch-pan-y select-none" style="max-width: min(100%, 360px); aspect-ratio: 3 / 4" data-stack><div
+                class="absolute inset-0 origin-bottom transition-[transform,opacity] duration-400 ease-[ease] will-change-[transform,opacity]"
+                style="transform: rotate(0deg) scale(1); opacity: 1; z-index: 1; pointer-events: auto"
+                data-stack-item
+            >
+                <div
+        class="rounded-xl border border-border bg-background-100 p-2 shadow-lg"
+         style="aspect-ratio: 3 / 4"
+    >
+        <div class="relative h-full w-full overflow-hidden rounded-lg">
+              <img src="https://placehold.co/400x530/4a564b/ffffff?text=Mountains" alt="Mountain landscape" class="absolute inset-0 h-full w-full object-cover" draggable="false" /><div class="absolute right-0 bottom-0 left-0 bg-white/60 px-4 py-3 backdrop-blur-sm"><p class="text-sm leading-snug text-text">Escape to the serene mountains</p></div>
+          </div>
+    </div>
+            </div></div>
+            
         </div></liko-card-stack
     >"
 `;
@@ -2518,8 +2525,8 @@ exports[`server rendering > Organisms/CardStack/TextOnly renders valid markup 1`
     </div>
             </div></div>
             <div class="flex items-center gap-4">
-                <button type="button" class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35" aria-label="Previous card" data-stack-prev disabled>
-                    <svg
+                  <button type="button" class="slide-hover flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35" aria-label="Previous card" data-stack-prev disabled>
+                      <svg
         width="18"
         height="18"
         viewBox="0 0 24 24"
@@ -2533,39 +2540,34 @@ exports[`server rendering > Organisms/CardStack/TextOnly renders valid markup 1`
     >
         <path d="M15 18l-6-6 6-6"></path>
     </svg>
-                </button>
-                <div class="flex items-center gap-1.5"><button
+                  </button>
+                  <div class="flex flex-wrap items-center justify-center"><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 1"
                 aria-current="true"
                 data-stack-dot="0"
             ></button><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 2"
                 aria-current="false"
                 data-stack-dot="1"
             ></button><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 3"
                 aria-current="false"
                 data-stack-dot="2"
             ></button><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 4"
                 aria-current="false"
                 data-stack-dot="3"
             ></button></div>
-                <button
-                    type="button"
-                    class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35"
-                    aria-label="Next card"
-                    data-stack-next
-                >
-                    <svg
+                  <button type="button" class="slide-hover flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35" aria-label="Next card" data-stack-next>
+                      <svg
         width="18"
         height="18"
         viewBox="0 0 24 24"
@@ -2579,8 +2581,8 @@ exports[`server rendering > Organisms/CardStack/TextOnly renders valid markup 1`
     >
         <path d="M9 18l6-6-6-6"></path>
     </svg>
-                </button>
-            </div>
+                  </button>
+              </div>
         </div></liko-card-stack
     >"
 `;
@@ -2616,8 +2618,8 @@ exports[`server rendering > Organisms/CardStack/TwoCards renders valid markup 1`
     </div>
             </div></div>
             <div class="flex items-center gap-4">
-                <button type="button" class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35" aria-label="Previous card" data-stack-prev disabled>
-                    <svg
+                  <button type="button" class="slide-hover flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35" aria-label="Previous card" data-stack-prev disabled>
+                      <svg
         width="18"
         height="18"
         viewBox="0 0 24 24"
@@ -2631,27 +2633,22 @@ exports[`server rendering > Organisms/CardStack/TwoCards renders valid markup 1`
     >
         <path d="M15 18l-6-6 6-6"></path>
     </svg>
-                </button>
-                <div class="flex items-center gap-1.5"><button
+                  </button>
+                  <div class="flex flex-wrap items-center justify-center"><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 1"
                 aria-current="true"
                 data-stack-dot="0"
             ></button><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 2"
                 aria-current="false"
                 data-stack-dot="1"
             ></button></div>
-                <button
-                    type="button"
-                    class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35"
-                    aria-label="Next card"
-                    data-stack-next
-                >
-                    <svg
+                  <button type="button" class="slide-hover flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35" aria-label="Next card" data-stack-next>
+                      <svg
         width="18"
         height="18"
         viewBox="0 0 24 24"
@@ -2665,8 +2662,8 @@ exports[`server rendering > Organisms/CardStack/TwoCards renders valid markup 1`
     >
         <path d="M9 18l6-6-6-6"></path>
     </svg>
-                </button>
-            </div>
+                  </button>
+              </div>
         </div></liko-card-stack
     >"
 `;
@@ -3643,8 +3640,8 @@ exports[`server rendering > Pages/HomePage/Default renders valid markup 1`] = `
     </div>
             </div></div>
             <div class="flex items-center gap-4">
-                <button type="button" class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35" aria-label="Previous card" data-stack-prev disabled>
-                    <svg
+                  <button type="button" class="slide-hover flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35" aria-label="Previous card" data-stack-prev disabled>
+                      <svg
         width="18"
         height="18"
         viewBox="0 0 24 24"
@@ -3658,39 +3655,34 @@ exports[`server rendering > Pages/HomePage/Default renders valid markup 1`] = `
     >
         <path d="M15 18l-6-6 6-6"></path>
     </svg>
-                </button>
-                <div class="flex items-center gap-1.5"><button
+                  </button>
+                  <div class="flex flex-wrap items-center justify-center"><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 1"
                 aria-current="true"
                 data-stack-dot="0"
             ></button><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 2"
                 aria-current="false"
                 data-stack-dot="1"
             ></button><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 3"
                 aria-current="false"
                 data-stack-dot="2"
             ></button><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 4"
                 aria-current="false"
                 data-stack-dot="3"
             ></button></div>
-                <button
-                    type="button"
-                    class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35"
-                    aria-label="Next card"
-                    data-stack-next
-                >
-                    <svg
+                  <button type="button" class="slide-hover flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35" aria-label="Next card" data-stack-next>
+                      <svg
         width="18"
         height="18"
         viewBox="0 0 24 24"
@@ -3704,8 +3696,8 @@ exports[`server rendering > Pages/HomePage/Default renders valid markup 1`] = `
     >
         <path d="M9 18l6-6-6-6"></path>
     </svg>
-                </button>
-            </div>
+                  </button>
+              </div>
         </div></liko-card-stack
     ></div>
     </div><section class="mt-16 xl:mt-24">
@@ -4191,8 +4183,8 @@ exports[`server rendering > Pages/ProjectDetail/Default renders valid markup 1`]
     </div>
             </div></div>
             <div class="flex items-center gap-4">
-                <button type="button" class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35" aria-label="Previous card" data-stack-prev disabled>
-                    <svg
+                  <button type="button" class="slide-hover flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35" aria-label="Previous card" data-stack-prev disabled>
+                      <svg
         width="18"
         height="18"
         viewBox="0 0 24 24"
@@ -4206,39 +4198,34 @@ exports[`server rendering > Pages/ProjectDetail/Default renders valid markup 1`]
     >
         <path d="M15 18l-6-6 6-6"></path>
     </svg>
-                </button>
-                <div class="flex items-center gap-1.5"><button
+                  </button>
+                  <div class="flex flex-wrap items-center justify-center"><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 1"
                 aria-current="true"
                 data-stack-dot="0"
             ></button><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 2"
                 aria-current="false"
                 data-stack-dot="1"
             ></button><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 3"
                 aria-current="false"
                 data-stack-dot="2"
             ></button><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 4"
                 aria-current="false"
                 data-stack-dot="3"
             ></button></div>
-                <button
-                    type="button"
-                    class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35"
-                    aria-label="Next card"
-                    data-stack-next
-                >
-                    <svg
+                  <button type="button" class="slide-hover flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35" aria-label="Next card" data-stack-next>
+                      <svg
         width="18"
         height="18"
         viewBox="0 0 24 24"
@@ -4252,8 +4239,8 @@ exports[`server rendering > Pages/ProjectDetail/Default renders valid markup 1`]
     >
         <path d="M9 18l6-6-6-6"></path>
     </svg>
-                </button>
-            </div>
+                  </button>
+              </div>
         </div></liko-card-stack
     >
             </div>
@@ -4323,8 +4310,8 @@ exports[`server rendering > Pages/ProjectDetail/WithoutButton renders valid mark
     </div>
             </div></div>
             <div class="flex items-center gap-4">
-                <button type="button" class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35" aria-label="Previous card" data-stack-prev disabled>
-                    <svg
+                  <button type="button" class="slide-hover flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35" aria-label="Previous card" data-stack-prev disabled>
+                      <svg
         width="18"
         height="18"
         viewBox="0 0 24 24"
@@ -4338,33 +4325,28 @@ exports[`server rendering > Pages/ProjectDetail/WithoutButton renders valid mark
     >
         <path d="M15 18l-6-6 6-6"></path>
     </svg>
-                </button>
-                <div class="flex items-center gap-1.5"><button
+                  </button>
+                  <div class="flex flex-wrap items-center justify-center"><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 1"
                 aria-current="true"
                 data-stack-dot="0"
             ></button><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 2"
                 aria-current="false"
                 data-stack-dot="1"
             ></button><button
                 type="button"
-                class="h-2 w-2 cursor-pointer rounded-full border-0 bg-border p-0 transition-colors aria-[current=true]:h-2.5 aria-[current=true]:w-2.5 aria-[current=true]:bg-foreground-80"
+                class="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 before:h-2 before:w-2 before:rounded-full before:bg-border before:transition-colors aria-[current=true]:before:h-2.5 aria-[current=true]:before:w-2.5 aria-[current=true]:before:bg-foreground-80"
                 aria-label="Go to card 3"
                 aria-current="false"
                 data-stack-dot="2"
             ></button></div>
-                <button
-                    type="button"
-                    class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35"
-                    aria-label="Next card"
-                    data-stack-next
-                >
-                    <svg
+                  <button type="button" class="slide-hover flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35" aria-label="Next card" data-stack-next>
+                      <svg
         width="18"
         height="18"
         viewBox="0 0 24 24"
@@ -4378,8 +4360,8 @@ exports[`server rendering > Pages/ProjectDetail/WithoutButton renders valid mark
     >
         <path d="M9 18l6-6-6-6"></path>
     </svg>
-                </button>
-            </div>
+                  </button>
+              </div>
         </div></liko-card-stack
     >
             </div>

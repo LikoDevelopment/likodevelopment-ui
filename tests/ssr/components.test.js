@@ -37,6 +37,12 @@ describe("server rendering", () => {
         expect(server.renderPagination({ total: 1 })).toBe("");
     });
 
+    it("leaves out the card stack navigation for a single card", () => {
+        const cards = [{ text: "One" }, { text: "Two" }];
+        expect(server.renderCardStack({ cards })).toContain("<button");
+        expect(server.renderCardStack({ cards: cards.slice(0, 1) })).not.toContain("<button");
+    });
+
     it("forwards the page sizes to the card grid", () => {
         const cards = Array.from({ length: 5 }, (_, index) => ({ heading: `Card ${index}` }));
         for (const render of [server.renderCardFilter, server.renderCardGridPage]) {

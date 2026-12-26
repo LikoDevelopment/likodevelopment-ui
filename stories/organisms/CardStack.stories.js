@@ -112,3 +112,7 @@ export const TwoCards = {
         ],
     },
 };
+
+export const SingleCard = {
+    args: { cards: portraitStackCards.slice(0, 1) },
+};
