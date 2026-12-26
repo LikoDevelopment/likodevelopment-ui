@@ -10,6 +10,7 @@ const TAGS = [
     "liko-flip-card",
     "liko-filter-bar",
     "liko-card-filter",
+    "liko-card-grid",
     "liko-card-stack",
     "liko-scroll-top",
     "liko-site-footer",

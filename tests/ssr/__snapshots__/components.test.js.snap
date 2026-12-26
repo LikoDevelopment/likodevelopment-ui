@@ -405,7 +405,10 @@ exports[`server rendering > Organisms/CardFilter/Default renders valid markup 1`
                 <liko-tag class="flex" data-label="Adventure"><button type="button" class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold slide-hover cursor-pointer border-0 bg-background-80 text-text select-none [--slide-hover-bg:var(--color-background-60)] aria-pressed:bg-foreground-60 aria-pressed:text-white aria-pressed:[--slide-hover-bg:var(--color-foreground-80)]" aria-pressed="false">Adventure</button></liko-tag><liko-tag class="flex" data-label="Beach"><button type="button" class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold slide-hover cursor-pointer border-0 bg-background-80 text-text select-none [--slide-hover-bg:var(--color-background-60)] aria-pressed:bg-foreground-60 aria-pressed:text-white aria-pressed:[--slide-hover-bg:var(--color-foreground-80)]" aria-pressed="false">Beach</button></liko-tag><liko-tag class="flex" data-label="Exotic"><button type="button" class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold slide-hover cursor-pointer border-0 bg-background-80 text-text select-none [--slide-hover-bg:var(--color-background-60)] aria-pressed:bg-foreground-60 aria-pressed:text-white aria-pressed:[--slide-hover-bg:var(--color-foreground-80)]" aria-pressed="false">Exotic</button></liko-tag><liko-tag class="flex" data-label="Nature"><button type="button" class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold slide-hover cursor-pointer border-0 bg-background-80 text-text select-none [--slide-hover-bg:var(--color-background-60)] aria-pressed:bg-foreground-60 aria-pressed:text-white aria-pressed:[--slide-hover-bg:var(--color-foreground-80)]" aria-pressed="false">Nature</button></liko-tag><liko-tag class="flex" data-label="Popular"><button type="button" class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold slide-hover cursor-pointer border-0 bg-background-80 text-text select-none [--slide-hover-bg:var(--color-background-60)] aria-pressed:bg-foreground-60 aria-pressed:text-white aria-pressed:[--slide-hover-bg:var(--color-foreground-80)]" aria-pressed="false">Popular</button></liko-tag><liko-tag class="flex" data-label="Relaxation"><button type="button" class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold slide-hover cursor-pointer border-0 bg-background-80 text-text select-none [--slide-hover-bg:var(--color-background-60)] aria-pressed:bg-foreground-60 aria-pressed:text-white aria-pressed:[--slide-hover-bg:var(--color-foreground-80)]" aria-pressed="false">Relaxation</button></liko-tag><liko-tag class="flex" data-label="Urban"><button type="button" class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold slide-hover cursor-pointer border-0 bg-background-80 text-text select-none [--slide-hover-bg:var(--color-background-60)] aria-pressed:bg-foreground-60 aria-pressed:text-white aria-pressed:[--slide-hover-bg:var(--color-foreground-80)]" aria-pressed="false">Urban</button></liko-tag>
             </div>
         </div></liko-filter-bar
-    ><div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 mt-6">
+    ><div
+        class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 mt-6"
+        
+    >
         <div
         class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
          data-tags="[&quot;Nature&quot;,&quot;Popular&quot;]"
@@ -481,8 +484,257 @@ exports[`server rendering > Organisms/CardFilter/Default renders valid markup 1`
     >"
 `;
 
+exports[`server rendering > Organisms/CardFilter/Paginated renders valid markup 1`] = `
+"<liko-card-filter class="block"
+        ><liko-filter-bar
+        ><div class="mb-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
+            <span class="text-base font-semibold" aria-hidden="true">Filter by:</span>
+            <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter by:">
+                <liko-tag class="flex" data-label="Adventure"><button type="button" class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold slide-hover cursor-pointer border-0 bg-background-80 text-text select-none [--slide-hover-bg:var(--color-background-60)] aria-pressed:bg-foreground-60 aria-pressed:text-white aria-pressed:[--slide-hover-bg:var(--color-foreground-80)]" aria-pressed="false">Adventure</button></liko-tag><liko-tag class="flex" data-label="Beach"><button type="button" class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold slide-hover cursor-pointer border-0 bg-background-80 text-text select-none [--slide-hover-bg:var(--color-background-60)] aria-pressed:bg-foreground-60 aria-pressed:text-white aria-pressed:[--slide-hover-bg:var(--color-foreground-80)]" aria-pressed="false">Beach</button></liko-tag><liko-tag class="flex" data-label="Exotic"><button type="button" class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold slide-hover cursor-pointer border-0 bg-background-80 text-text select-none [--slide-hover-bg:var(--color-background-60)] aria-pressed:bg-foreground-60 aria-pressed:text-white aria-pressed:[--slide-hover-bg:var(--color-foreground-80)]" aria-pressed="false">Exotic</button></liko-tag><liko-tag class="flex" data-label="Nature"><button type="button" class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold slide-hover cursor-pointer border-0 bg-background-80 text-text select-none [--slide-hover-bg:var(--color-background-60)] aria-pressed:bg-foreground-60 aria-pressed:text-white aria-pressed:[--slide-hover-bg:var(--color-foreground-80)]" aria-pressed="false">Nature</button></liko-tag><liko-tag class="flex" data-label="Popular"><button type="button" class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold slide-hover cursor-pointer border-0 bg-background-80 text-text select-none [--slide-hover-bg:var(--color-background-60)] aria-pressed:bg-foreground-60 aria-pressed:text-white aria-pressed:[--slide-hover-bg:var(--color-foreground-80)]" aria-pressed="false">Popular</button></liko-tag><liko-tag class="flex" data-label="Relaxation"><button type="button" class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold slide-hover cursor-pointer border-0 bg-background-80 text-text select-none [--slide-hover-bg:var(--color-background-60)] aria-pressed:bg-foreground-60 aria-pressed:text-white aria-pressed:[--slide-hover-bg:var(--color-foreground-80)]" aria-pressed="false">Relaxation</button></liko-tag><liko-tag class="flex" data-label="Urban"><button type="button" class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold slide-hover cursor-pointer border-0 bg-background-80 text-text select-none [--slide-hover-bg:var(--color-background-60)] aria-pressed:bg-foreground-60 aria-pressed:text-white aria-pressed:[--slide-hover-bg:var(--color-foreground-80)]" aria-pressed="false">Urban</button></liko-tag>
+            </div>
+        </div></liko-filter-bar
+    ><liko-card-grid class="block scroll-mt-6" data-page-size="6"
+        ><div
+        class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 *:data-off-page:hidden noscript:*:data-off-page:flex mt-6"
+         data-card-grid
+    >
+        <div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+         data-tags="[&quot;Nature&quot;,&quot;Popular&quot;]"
+    >
+        <img src="https://placehold.co/600x400/4a564b/ffffff?text=Mountains" alt="Mountain landscape" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Nature</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Popular</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>Mountain Retreat</h3><p class="text-sm leading-relaxed text-foreground-60">Escape to the serene mountains and enjoy breathtaking views with fresh alpine air.</p><div class="mt-auto pt-4">
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Book Now</button>
+                      </div>
+        </div>
+    </div><div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+         data-tags="[&quot;Beach&quot;,&quot;Relaxation&quot;]"
+    >
+        <img src="https://placehold.co/600x400/627663/ffffff?text=Ocean" alt="Ocean view" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Beach</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Relaxation</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>Ocean Breeze</h3><p class="text-sm leading-relaxed text-foreground-60">Relax by the coast with the soothing sound of waves and golden sunsets.</p><div class="mt-auto pt-4">
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Explore</button>
+                      </div>
+        </div>
+    </div><div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+         data-tags="[&quot;Adventure&quot;,&quot;Nature&quot;]"
+    >
+        <img src="https://placehold.co/600x400/7d937e/ffffff?text=Forest" alt="Forest path" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Adventure</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Nature</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>Forest Walk</h3><p class="text-sm leading-relaxed text-foreground-60">Discover hidden trails through ancient forests and reconnect with nature.</p><div class="mt-auto pt-4">
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Enjoy</button>
+                      </div>
+        </div>
+    </div><div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+         data-tags="[&quot;Urban&quot;]"
+    >
+        <img src="https://placehold.co/600x400/322f2f/ffffff?text=City" alt="City skyline" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Urban</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>City Lights</h3><p class="text-sm leading-relaxed text-foreground-60">Experience the vibrant nightlife and cultural richness of the city.</p><div class="mt-auto pt-4">
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Discover</button>
+                      </div>
+        </div>
+    </div><div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+         data-tags="[&quot;Adventure&quot;,&quot;Exotic&quot;]"
+    >
+        <img src="https://placehold.co/600x400/7c7272/ffffff?text=Desert" alt="Desert landscape" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Adventure</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Exotic</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>Desert Dunes</h3><p class="text-sm leading-relaxed text-foreground-60">Witness the vast golden dunes stretching endlessly under a clear sky.</p>
+        </div>
+    </div><div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+         data-tags="[&quot;Relaxation&quot;,&quot;Nature&quot;]"
+    >
+        <img src="https://placehold.co/600x400/95b196/ffffff?text=Lake" alt="Lake view" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Relaxation</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Nature</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>Lake Serenity</h3><p class="text-sm leading-relaxed text-foreground-60">Find peace by the still waters of a pristine mountain lake.</p><div class="mt-auto pt-4">
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Visit</button>
+                      </div>
+        </div>
+    </div><div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+         data-tags="[&quot;Nature&quot;,&quot;Popular&quot;]" data-off-page
+    >
+        <img src="https://placehold.co/600x400/4a564b/ffffff?text=Mountains" alt="Mountain landscape" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Nature</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Popular</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>Mountain Retreat II</h3><p class="text-sm leading-relaxed text-foreground-60">Escape to the serene mountains and enjoy breathtaking views with fresh alpine air.</p><div class="mt-auto pt-4">
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Book Now</button>
+                      </div>
+        </div>
+    </div><div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+         data-tags="[&quot;Beach&quot;,&quot;Relaxation&quot;]" data-off-page
+    >
+        <img src="https://placehold.co/600x400/627663/ffffff?text=Ocean" alt="Ocean view" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Beach</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Relaxation</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>Ocean Breeze II</h3><p class="text-sm leading-relaxed text-foreground-60">Relax by the coast with the soothing sound of waves and golden sunsets.</p><div class="mt-auto pt-4">
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Explore</button>
+                      </div>
+        </div>
+    </div><div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+         data-tags="[&quot;Adventure&quot;,&quot;Nature&quot;]" data-off-page
+    >
+        <img src="https://placehold.co/600x400/7d937e/ffffff?text=Forest" alt="Forest path" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Adventure</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Nature</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>Forest Walk II</h3><p class="text-sm leading-relaxed text-foreground-60">Discover hidden trails through ancient forests and reconnect with nature.</p><div class="mt-auto pt-4">
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Enjoy</button>
+                      </div>
+        </div>
+    </div><div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+         data-tags="[&quot;Urban&quot;]" data-off-page
+    >
+        <img src="https://placehold.co/600x400/322f2f/ffffff?text=City" alt="City skyline" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Urban</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>City Lights II</h3><p class="text-sm leading-relaxed text-foreground-60">Experience the vibrant nightlife and cultural richness of the city.</p><div class="mt-auto pt-4">
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Discover</button>
+                      </div>
+        </div>
+    </div><div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+         data-tags="[&quot;Adventure&quot;,&quot;Exotic&quot;]" data-off-page
+    >
+        <img src="https://placehold.co/600x400/7c7272/ffffff?text=Desert" alt="Desert landscape" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Adventure</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Exotic</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>Desert Dunes II</h3><p class="text-sm leading-relaxed text-foreground-60">Witness the vast golden dunes stretching endlessly under a clear sky.</p>
+        </div>
+    </div><div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+         data-tags="[&quot;Relaxation&quot;,&quot;Nature&quot;]" data-off-page
+    >
+        <img src="https://placehold.co/600x400/95b196/ffffff?text=Lake" alt="Lake view" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Relaxation</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Nature</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>Lake Serenity II</h3><p class="text-sm leading-relaxed text-foreground-60">Find peace by the still waters of a pristine mountain lake.</p><div class="mt-auto pt-4">
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Visit</button>
+                      </div>
+        </div>
+    </div><div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+         data-tags="[&quot;Nature&quot;,&quot;Popular&quot;]" data-off-page
+    >
+        <img src="https://placehold.co/600x400/4a564b/ffffff?text=Mountains" alt="Mountain landscape" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Nature</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Popular</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>Mountain Retreat III</h3><p class="text-sm leading-relaxed text-foreground-60">Escape to the serene mountains and enjoy breathtaking views with fresh alpine air.</p><div class="mt-auto pt-4">
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Book Now</button>
+                      </div>
+        </div>
+    </div><div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+         data-tags="[&quot;Beach&quot;,&quot;Relaxation&quot;]" data-off-page
+    >
+        <img src="https://placehold.co/600x400/627663/ffffff?text=Ocean" alt="Ocean view" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Beach</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Relaxation</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>Ocean Breeze III</h3><p class="text-sm leading-relaxed text-foreground-60">Relax by the coast with the soothing sound of waves and golden sunsets.</p><div class="mt-auto pt-4">
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Explore</button>
+                      </div>
+        </div>
+    </div>
+    </div><nav
+        class="mt-8 flex flex-wrap items-center justify-center gap-1.5 noscript:hidden"
+        aria-label="Pagination"
+        data-pagination
+    >
+        <button type="button" class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]" aria-label="Previous page" data-page-prev disabled>
+            <svg
+        width="18"
+        height="18"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+        focusable="false"
+    >
+        <path d="M15 18l-6-6 6-6"></path>
+    </svg>
+        </button>
+        <button
+                    type="button"
+                    class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                    aria-label="Go to page 1"
+                    aria-current="page"
+                    data-page="0"
+                >
+                    1
+                </button><button
+                    type="button"
+                    class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                    aria-label="Go to page 2"
+                    aria-current="false"
+                    data-page="1"
+                >
+                    2
+                </button><button
+                    type="button"
+                    class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                    aria-label="Go to page 3"
+                    aria-current="false"
+                    data-page="2"
+                >
+                    3
+                </button>
+        <button type="button" class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]" aria-label="Next page" data-page-next>
+            <svg
+        width="18"
+        height="18"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+        focusable="false"
+    >
+        <path d="M9 18l6-6-6-6"></path>
+    </svg>
+        </button>
+    </nav></liko-card-grid
+    ></liko-card-filter
+    >"
+`;
+
 exports[`server rendering > Organisms/CardGrid/Default renders valid markup 1`] = `
-"<div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+"<div
+        class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"
+        
+    >
         <div
         class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
         
@@ -523,8 +775,248 @@ exports[`server rendering > Organisms/CardGrid/Default renders valid markup 1`] 
     </div>"
 `;
 
+exports[`server rendering > Organisms/CardGrid/Paginated renders valid markup 1`] = `
+"<liko-card-grid class="block scroll-mt-6" data-page-size="6"
+        ><div
+        class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 *:data-off-page:hidden noscript:*:data-off-page:flex"
+         data-card-grid
+    >
+        <div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+        
+    >
+        <img src="https://placehold.co/600x400/4a564b/ffffff?text=Mountains" alt="Mountain landscape" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Nature</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Popular</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>Mountain Retreat</h3><p class="text-sm leading-relaxed text-foreground-60">Escape to the serene mountains and enjoy breathtaking views with fresh alpine air.</p><div class="mt-auto pt-4">
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Book Now</button>
+                      </div>
+        </div>
+    </div><div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+        
+    >
+        <img src="https://placehold.co/600x400/627663/ffffff?text=Ocean" alt="Ocean view" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Beach</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Relaxation</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>Ocean Breeze</h3><p class="text-sm leading-relaxed text-foreground-60">Relax by the coast with the soothing sound of waves and golden sunsets.</p><div class="mt-auto pt-4">
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Explore</button>
+                      </div>
+        </div>
+    </div><div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+        
+    >
+        <img src="https://placehold.co/600x400/7d937e/ffffff?text=Forest" alt="Forest path" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Adventure</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Nature</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>Forest Walk</h3><p class="text-sm leading-relaxed text-foreground-60">Discover hidden trails through ancient forests and reconnect with nature.</p><div class="mt-auto pt-4">
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Enjoy</button>
+                      </div>
+        </div>
+    </div><div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+        
+    >
+        <img src="https://placehold.co/600x400/322f2f/ffffff?text=City" alt="City skyline" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Urban</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>City Lights</h3><p class="text-sm leading-relaxed text-foreground-60">Experience the vibrant nightlife and cultural richness of the city.</p><div class="mt-auto pt-4">
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Discover</button>
+                      </div>
+        </div>
+    </div><div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+        
+    >
+        <img src="https://placehold.co/600x400/7c7272/ffffff?text=Desert" alt="Desert landscape" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Adventure</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Exotic</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>Desert Dunes</h3><p class="text-sm leading-relaxed text-foreground-60">Witness the vast golden dunes stretching endlessly under a clear sky.</p>
+        </div>
+    </div><div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+        
+    >
+        <img src="https://placehold.co/600x400/95b196/ffffff?text=Lake" alt="Lake view" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Relaxation</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Nature</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>Lake Serenity</h3><p class="text-sm leading-relaxed text-foreground-60">Find peace by the still waters of a pristine mountain lake.</p><div class="mt-auto pt-4">
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Visit</button>
+                      </div>
+        </div>
+    </div><div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+         data-off-page
+    >
+        <img src="https://placehold.co/600x400/4a564b/ffffff?text=Mountains" alt="Mountain landscape" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Nature</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Popular</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>Mountain Retreat II</h3><p class="text-sm leading-relaxed text-foreground-60">Escape to the serene mountains and enjoy breathtaking views with fresh alpine air.</p><div class="mt-auto pt-4">
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Book Now</button>
+                      </div>
+        </div>
+    </div><div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+         data-off-page
+    >
+        <img src="https://placehold.co/600x400/627663/ffffff?text=Ocean" alt="Ocean view" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Beach</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Relaxation</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>Ocean Breeze II</h3><p class="text-sm leading-relaxed text-foreground-60">Relax by the coast with the soothing sound of waves and golden sunsets.</p><div class="mt-auto pt-4">
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Explore</button>
+                      </div>
+        </div>
+    </div><div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+         data-off-page
+    >
+        <img src="https://placehold.co/600x400/7d937e/ffffff?text=Forest" alt="Forest path" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Adventure</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Nature</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>Forest Walk II</h3><p class="text-sm leading-relaxed text-foreground-60">Discover hidden trails through ancient forests and reconnect with nature.</p><div class="mt-auto pt-4">
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Enjoy</button>
+                      </div>
+        </div>
+    </div><div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+         data-off-page
+    >
+        <img src="https://placehold.co/600x400/322f2f/ffffff?text=City" alt="City skyline" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Urban</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>City Lights II</h3><p class="text-sm leading-relaxed text-foreground-60">Experience the vibrant nightlife and cultural richness of the city.</p><div class="mt-auto pt-4">
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Discover</button>
+                      </div>
+        </div>
+    </div><div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+         data-off-page
+    >
+        <img src="https://placehold.co/600x400/7c7272/ffffff?text=Desert" alt="Desert landscape" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Adventure</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Exotic</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>Desert Dunes II</h3><p class="text-sm leading-relaxed text-foreground-60">Witness the vast golden dunes stretching endlessly under a clear sky.</p>
+        </div>
+    </div><div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+         data-off-page
+    >
+        <img src="https://placehold.co/600x400/95b196/ffffff?text=Lake" alt="Lake view" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Relaxation</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Nature</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>Lake Serenity II</h3><p class="text-sm leading-relaxed text-foreground-60">Find peace by the still waters of a pristine mountain lake.</p><div class="mt-auto pt-4">
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Visit</button>
+                      </div>
+        </div>
+    </div><div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+         data-off-page
+    >
+        <img src="https://placehold.co/600x400/4a564b/ffffff?text=Mountains" alt="Mountain landscape" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Nature</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Popular</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>Mountain Retreat III</h3><p class="text-sm leading-relaxed text-foreground-60">Escape to the serene mountains and enjoy breathtaking views with fresh alpine air.</p><div class="mt-auto pt-4">
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Book Now</button>
+                      </div>
+        </div>
+    </div><div
+        class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
+         data-off-page
+    >
+        <img src="https://placehold.co/600x400/627663/ffffff?text=Ocean" alt="Ocean view" class="h-48 w-full object-cover" /><div class="flex flex-wrap gap-2 px-5 pt-4">
+                      <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Beach</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Relaxation</span>
+                  </div>
+        <div class="flex grow flex-col p-5">
+            <h3>Ocean Breeze III</h3><p class="text-sm leading-relaxed text-foreground-60">Relax by the coast with the soothing sound of waves and golden sunsets.</p><div class="mt-auto pt-4">
+                          <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="card-button">Explore</button>
+                      </div>
+        </div>
+    </div>
+    </div><nav
+        class="mt-8 flex flex-wrap items-center justify-center gap-1.5 noscript:hidden"
+        aria-label="Pagination"
+        data-pagination
+    >
+        <button type="button" class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]" aria-label="Previous page" data-page-prev disabled>
+            <svg
+        width="18"
+        height="18"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+        focusable="false"
+    >
+        <path d="M15 18l-6-6 6-6"></path>
+    </svg>
+        </button>
+        <button
+                    type="button"
+                    class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                    aria-label="Go to page 1"
+                    aria-current="page"
+                    data-page="0"
+                >
+                    1
+                </button><button
+                    type="button"
+                    class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                    aria-label="Go to page 2"
+                    aria-current="false"
+                    data-page="1"
+                >
+                    2
+                </button><button
+                    type="button"
+                    class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]"
+                    aria-label="Go to page 3"
+                    aria-current="false"
+                    data-page="2"
+                >
+                    3
+                </button>
+        <button type="button" class="slide-hover flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border-2 border-border bg-background-100 p-0 text-sm font-semibold text-foreground-80 shadow-sm [--slide-hover-bg:var(--color-background-60)] disabled:cursor-default disabled:opacity-35 aria-[current=page]:border-foreground-80 aria-[current=page]:bg-foreground-80 aria-[current=page]:text-white aria-[current=page]:[--slide-hover-bg:var(--color-foreground-100)]" aria-label="Next page" data-page-next>
+            <svg
+        width="18"
+        height="18"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+        focusable="false"
+    >
+        <path d="M9 18l6-6-6-6"></path>
+    </svg>
+        </button>
+    </nav></liko-card-grid
+    >"
+`;
+
 exports[`server rendering > Organisms/CardGrid/SixCards renders valid markup 1`] = `
-"<div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+"<div
+        class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"
+        
+    >
         <div
         class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
         
@@ -600,7 +1092,10 @@ exports[`server rendering > Organisms/CardGrid/SixCards renders valid markup 1`]
 `;
 
 exports[`server rendering > Organisms/CardGrid/TwoCards renders valid markup 1`] = `
-"<div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+"<div
+        class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"
+        
+    >
         <div
         class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
         
@@ -2011,7 +2506,10 @@ exports[`server rendering > Pages/CardGridPage/Default renders valid markup 1`] 
         <div class="mb-10">
             <button type="button" class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-6 py-3 text-base bg-foreground-80 text-white" style="--slide-hover-bg: var(--color-foreground-100)"  data-action="page-button">Get Started</button>
         </div>
-        <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div
+        class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"
+        
+    >
         <div
         class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
         
@@ -2264,7 +2762,10 @@ exports[`server rendering > Pages/HomePage/Default renders valid markup 1`] = `
                 <liko-tag class="flex" data-label="Adventure"><button type="button" class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold slide-hover cursor-pointer border-0 bg-background-80 text-text select-none [--slide-hover-bg:var(--color-background-60)] aria-pressed:bg-foreground-60 aria-pressed:text-white aria-pressed:[--slide-hover-bg:var(--color-foreground-80)]" aria-pressed="false">Adventure</button></liko-tag><liko-tag class="flex" data-label="Beach"><button type="button" class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold slide-hover cursor-pointer border-0 bg-background-80 text-text select-none [--slide-hover-bg:var(--color-background-60)] aria-pressed:bg-foreground-60 aria-pressed:text-white aria-pressed:[--slide-hover-bg:var(--color-foreground-80)]" aria-pressed="false">Beach</button></liko-tag><liko-tag class="flex" data-label="Exotic"><button type="button" class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold slide-hover cursor-pointer border-0 bg-background-80 text-text select-none [--slide-hover-bg:var(--color-background-60)] aria-pressed:bg-foreground-60 aria-pressed:text-white aria-pressed:[--slide-hover-bg:var(--color-foreground-80)]" aria-pressed="false">Exotic</button></liko-tag><liko-tag class="flex" data-label="Nature"><button type="button" class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold slide-hover cursor-pointer border-0 bg-background-80 text-text select-none [--slide-hover-bg:var(--color-background-60)] aria-pressed:bg-foreground-60 aria-pressed:text-white aria-pressed:[--slide-hover-bg:var(--color-foreground-80)]" aria-pressed="false">Nature</button></liko-tag><liko-tag class="flex" data-label="Popular"><button type="button" class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold slide-hover cursor-pointer border-0 bg-background-80 text-text select-none [--slide-hover-bg:var(--color-background-60)] aria-pressed:bg-foreground-60 aria-pressed:text-white aria-pressed:[--slide-hover-bg:var(--color-foreground-80)]" aria-pressed="false">Popular</button></liko-tag><liko-tag class="flex" data-label="Relaxation"><button type="button" class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold slide-hover cursor-pointer border-0 bg-background-80 text-text select-none [--slide-hover-bg:var(--color-background-60)] aria-pressed:bg-foreground-60 aria-pressed:text-white aria-pressed:[--slide-hover-bg:var(--color-foreground-80)]" aria-pressed="false">Relaxation</button></liko-tag><liko-tag class="flex" data-label="Urban"><button type="button" class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold slide-hover cursor-pointer border-0 bg-background-80 text-text select-none [--slide-hover-bg:var(--color-background-60)] aria-pressed:bg-foreground-60 aria-pressed:text-white aria-pressed:[--slide-hover-bg:var(--color-foreground-80)]" aria-pressed="false">Urban</button></liko-tag>
             </div>
         </div></liko-filter-bar
-    ><div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 mt-6">
+    ><div
+        class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 mt-6"
+        
+    >
         <div
         class="flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm"
          data-tags="[&quot;Nature&quot;,&quot;Popular&quot;]"

@@ -24,7 +24,7 @@ export const cardFilterTemplate = ({ filterLabel, cards = [] }) =>
     >`;
 
 /**
- * Renders a filter bar above a card grid. All cards are visible in the HTML,
- * the client script hides the ones that match none of the selected tags.
+ * Renders a filter bar above a card grid. All cards are in the HTML, the client script hides the ones
+ * that match none of the selected tags and splits more than 6 matching cards into pages.
  */
 export const renderCardFilter = toRenderer(cardFilterTemplate);

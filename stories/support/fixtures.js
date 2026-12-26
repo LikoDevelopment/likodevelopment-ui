@@ -50,6 +50,13 @@ export const destinationCards = [
     },
 ];
 
+/** Fourteen cards, enough for three pages of the card grid. */
+export const manyDestinationCards = [
+    ...destinationCards,
+    ...destinationCards.map((card) => ({ ...card, heading: `${card.heading} II` })),
+    ...destinationCards.slice(0, 2).map((card) => ({ ...card, heading: `${card.heading} III` })),
+];
+
 export const portraitStackCards = [
     {
         imageSrc: "https://placehold.co/400x530/4a564b/ffffff?text=Mountains",

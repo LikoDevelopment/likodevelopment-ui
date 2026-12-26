@@ -1,7 +1,7 @@
 import { expect, fn, userEvent, waitFor, within } from "storybook/test";
 
 import { renderCardFilter } from "../../src/components/organisms/card-filter.js";
-import { destinationCards } from "../support/fixtures.js";
+import { destinationCards, manyDestinationCards } from "../support/fixtures.js";
 import { mount } from "../support/mount.js";
 
 export default {
@@ -41,5 +41,38 @@ export const Default = {
         await userEvent.click(canvas.getByRole("button", { name: "Beach" }));
         await userEvent.click(canvas.getByRole("button", { name: "Urban" }));
         await waitFor(() => expect(headings()).toHaveLength(6));
+    },
+};
+
+export const Paginated = {
+    args: {
+        filterLabel: "Filter by:",
+        cards: manyDestinationCards,
+    },
+    play: async ({ args, canvasElement }) => {
+        const canvas = within(canvasElement);
+        const headings = () => canvas.queryAllByRole("heading", { level: 3 }).map((h) => h.textContent);
+        const pages = () => canvas.queryAllByRole("button", { name: /^Go to page/ });
+        await expect(headings()).toHaveLength(6);
+        await expect(pages()).toHaveLength(3);
+        await userEvent.click(canvas.getByRole("button", { name: "Go to page 3" }));
+
+        // Matches come from all pages, and the result starts at its first page.
+        await userEvent.click(canvas.getByRole("button", { name: "Nature" }));
+        await expect(args.onCardFilterChange.mock.lastCall[0].detail).toEqual({ activeTags: ["Nature"], visible: 7 });
+        await expect(headings()).toHaveLength(6);
+        await expect(pages()).toHaveLength(2);
+        await userEvent.click(canvas.getByRole("button", { name: "Next page" }));
+        await expect(headings()).toEqual(["Mountain Retreat III"]);
+
+        // Six or fewer matches need no pagination.
+        await userEvent.click(canvas.getByRole("button", { name: "Nature" }));
+        await userEvent.click(canvas.getByRole("button", { name: "Beach" }));
+        await expect(headings()).toEqual(["Ocean Breeze", "Ocean Breeze II", "Ocean Breeze III"]);
+        await expect(canvas.queryByRole("navigation", { name: "Pagination" })).toBeNull();
+
+        await userEvent.click(canvas.getByRole("button", { name: "Beach" }));
+        await expect(headings()).toHaveLength(6);
+        await expect(pages()).toHaveLength(3);
     },
 };

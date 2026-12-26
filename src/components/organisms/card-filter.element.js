@@ -1,11 +1,13 @@
 import { define, LikoElement } from "../../core/element.js";
 import "../molecules/filter-bar.element.js";
+import "./card-grid.element.js";
 
 /**
  * Client behaviour for `renderCardFilter()`: shows only cards that have at least one selected tag,
- * or all cards when nothing is selected.
+ * or all cards when nothing is selected. The filter covers the cards of all pages, and a paginated
+ * grid starts again at the first page of the matching cards.
  *
- * @fires card-filter-change - `detail: { activeTags: string[], visible: number }`
+ * @fires card-filter-change - `detail: { activeTags: string[], visible: number }`, `visible` counts the matching cards on all pages.
  */
 export class LikoCardFilter extends LikoElement {
     /** @param {AbortSignal} signal */
@@ -30,6 +32,9 @@ export class LikoCardFilter extends LikoElement {
             card.toggleAttribute("hidden", !show);
             if (show) visible++;
         }
+        /** @type {import("./card-grid.element.js").LikoCardGrid | null} */ (
+            this.querySelector("liko-card-grid")
+        )?.refresh();
         this.emit("card-filter-change", { activeTags, visible });
     }
 }

@@ -2,7 +2,7 @@
 
 Server-side-ready UI components for likodevelopment.com and other sites, in plain JavaScript.
 
-Every component is a **render function** that returns an HTML string. It runs in Node, in any static site generator (Astro, Eleventy, …), on an edge runtime or in the browser, because it never touches the DOM. The few components that need interactivity (flip cards, card stack, filters, toggle tags) also have a small **custom element** that attaches behaviour to that server-rendered HTML. It never rebuilds the markup, so pages are complete and readable before any JavaScript runs.
+Every component is a **render function** that returns an HTML string. It runs in Node, in any static site generator (Astro, Eleventy, …), on an edge runtime or in the browser, because it never touches the DOM. The few components that need interactivity (flip cards, card stack, filters, pagination, toggle tags) also have a small **custom element** that attaches behaviour to that server-rendered HTML. It never rebuilds the markup, so pages are complete and readable before any JavaScript runs.
 
 - 📄 **HTML first**: content is in the HTML for SEO, no-JS visitors and fast first paint
 - 🧩 **Vanilla JS**: no framework, no runtime dependencies, only standard custom elements
@@ -95,7 +95,8 @@ Interactive components emit bubbling custom events once the client script is loa
 | ------------------ | -------------------- | --------------------------------------- |
 | `liko-tag`         | `toggle`             | `{ label, active }`                     |
 | `liko-filter-bar`  | `filter-change`      | `{ activeTags }`                        |
-| `liko-card-filter` | `card-filter-change` | `{ activeTags, visible }`               |
+| `liko-card-filter` | `card-filter-change` | `{ activeTags, visible }`, `visible` counts the matches on all pages |
+| `liko-card-grid`   | `page-change`        | `{ index, total }`                      |
 | `liko-flip-card`   | `flip`               | `{ flipped }`                           |
 | `liko-card-stack`  | `card-change`        | `{ index, total }`                      |
 
