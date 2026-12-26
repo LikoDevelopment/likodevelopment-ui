@@ -4,8 +4,8 @@ import "./card-grid.element.js";
 
 /**
  * Client behaviour for `renderCardFilter()`: shows only cards that have at least one selected tag,
- * or all cards when nothing is selected. The filter covers the cards of all pages, and a paginated
- * grid starts again at the first page of the matching cards.
+ * or all cards when nothing is selected. The filter covers all cards, also those that are on
+ * other pages or behind "Show more", and the grid starts again at the first matching cards.
  *
  * @fires card-filter-change - `detail: { activeTags: string[], visible: number }`, `visible` counts the matching cards on all pages.
  */

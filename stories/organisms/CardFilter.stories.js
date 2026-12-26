@@ -76,3 +76,28 @@ export const Paginated = {
         await expect(pages()).toHaveLength(3);
     },
 };
+
+export const ShowMoreOnMobile = {
+    args: Paginated.args,
+    globals: { viewport: { value: "mobile1" } },
+    play: async ({ args, canvasElement }) => {
+        const canvas = within(canvasElement);
+        const headings = () => canvas.queryAllByRole("heading", { level: 3 }).map((h) => h.textContent);
+        await expect(headings()).toHaveLength(3);
+        await userEvent.click(canvas.getByRole("button", { name: "Show more" }));
+        await expect(headings()).toHaveLength(6);
+
+        // Matches come from all cards, and the result starts with its first three.
+        await userEvent.click(canvas.getByRole("button", { name: "Nature" }));
+        await expect(args.onCardFilterChange.mock.lastCall[0].detail).toEqual({ activeTags: ["Nature"], visible: 7 });
+        await expect(headings()).toEqual(["Mountain Retreat", "Forest Walk", "Lake Serenity"]);
+        await userEvent.click(canvas.getByRole("button", { name: "Show more" }));
+        await expect(headings()).toHaveLength(6);
+
+        // Three or fewer matches need no button.
+        await userEvent.click(canvas.getByRole("button", { name: "Nature" }));
+        await userEvent.click(canvas.getByRole("button", { name: "Beach" }));
+        await expect(headings()).toEqual(["Ocean Breeze", "Ocean Breeze II", "Ocean Breeze III"]);
+        await expect(canvas.queryByRole("button", { name: "Show more" })).toBeNull();
+    },
+};

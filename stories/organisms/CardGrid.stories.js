@@ -8,12 +8,14 @@ export default {
     title: "Organisms/CardGrid",
     tags: ["autodocs"],
     parameters: { liko: { render: renderCardGrid } },
-    render: ({ onPageChange, ...args }) => mount(renderCardGrid(args), { "page-change": onPageChange }),
+    render: ({ onPageChange, onShowMore, ...args }) =>
+        mount(renderCardGrid(args), { "page-change": onPageChange, "show-more": onShowMore }),
     argTypes: {
         cards: { control: "object" },
         pageSize: { control: "number" },
+        mobilePageSize: { control: "number" },
     },
-    args: { onPageChange: fn() },
+    args: { onPageChange: fn(), onShowMore: fn() },
 };
 
 export const Default = {
@@ -37,6 +39,7 @@ export const Paginated = {
         const next = canvas.getByRole("button", { name: "Next page" });
         await expect(headings()).toHaveLength(6);
         await expect(prev).toBeDisabled();
+        await expect(canvas.queryByRole("button", { name: "Show more" })).toBeNull();
 
         await userEvent.click(next);
         await expect(headings()[0]).toBe("Mountain Retreat II");
@@ -53,5 +56,28 @@ export const Paginated = {
         await userEvent.click(canvas.getByRole("button", { name: "Go to page 1" }));
         await expect(headings()[0]).toBe("Mountain Retreat");
         await expect(args.onPageChange).toHaveBeenCalledTimes(3);
+    },
+};
+
+export const ShowMoreOnMobile = {
+    args: { cards: destinationCards.concat(manyDestinationCards.slice(6, 8)) },
+    globals: { viewport: { value: "mobile1" } },
+    play: async ({ args, canvasElement }) => {
+        const canvas = within(canvasElement);
+        const headings = () => canvas.queryAllByRole("heading", { level: 3 }).map((h) => h.textContent);
+        const showMore = canvas.getByRole("button", { name: "Show more" });
+        await expect(headings()).toHaveLength(3);
+        await expect(canvas.queryByRole("navigation", { name: "Pagination" })).toBeNull();
+
+        // New cards are added below, the focus moves to the first of them.
+        await userEvent.click(showMore);
+        await expect(headings()).toHaveLength(6);
+        await expect(document.activeElement).toHaveTextContent("City Lights");
+        await expect(args.onShowMore.mock.lastCall[0].detail).toEqual({ visible: 6, total: 8 });
+
+        await userEvent.click(showMore);
+        await expect(headings()).toHaveLength(8);
+        await expect(showMore).not.toBeVisible();
+        await expect(canvas.queryByRole("navigation", { name: "Pagination" })).toBeNull();
     },
 };
