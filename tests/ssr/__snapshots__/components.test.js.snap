@@ -349,6 +349,114 @@ exports[`server rendering > Molecules/MetaList/Minimal renders valid markup 1`] 
     </dl>"
 `;
 
+exports[`server rendering > Molecules/PostTeaser/Default renders valid markup 1`] = `
+"<article
+        class="flex items-center gap-6 border-b border-border px-6 py-6 lg:px-10 slide-hover [--slide-hover-bg:var(--color-background-80)]"
+    >
+        <div class="grid min-w-0 flex-1 gap-2 lg:grid-cols-[10rem_1fr] lg:gap-6">
+            <div class="lg:pt-1.5"><time
+              class="block text-xs font-semibold tracking-wide text-foreground-60 uppercase"
+               datetime="2026-11-12"
+              >12 November 2026</time
+          ></div>
+            <div>
+                <h3 class="mb-1"><a
+              href="#trails"
+              
+              class="text-text no-underline after:absolute after:inset-0"
+              >Designing Trails for Every Season</a
+          ></h3><p class="mb-0 line-clamp-2 text-sm text-foreground-60">What we learned from a year of planning routes that work in snow, rain and summer heat.</p>
+            </div>
+        </div>
+        <span class="shrink-0 text-foreground-60"><svg
+        width="22"
+        height="22"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+        focusable="false"
+    >
+        <path d="M9 18l6-6-6-6"></path>
+    </svg></span>
+    </article>"
+`;
+
+exports[`server rendering > Molecules/PostTeaser/Featured renders valid markup 1`] = `
+"<article
+        class="grid grid-cols-1 overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm lg:grid-cols-2"
+    >
+        <div class="relative h-56 sm:h-72 lg:h-auto lg:min-h-88">
+                      <img
+                          src="https://placehold.co/1200x800/4a564b/ffffff?text=Trails"
+                          alt="Trail through a forest"
+                          class="absolute inset-0 h-full w-full object-cover"
+                      />
+                  </div>
+        <div class="flex flex-col items-start justify-center gap-5 p-6 lg:p-10">
+            <div><time
+              class="block text-xs font-semibold tracking-wide text-foreground-60 uppercase"
+               datetime="2026-11-12"
+              >12 November 2026</time
+          ><h3 class="mt-3 mb-0 text-2xl leading-snug lg:text-3xl lg:leading-snug">Designing Trails for Every Season</h3></div><p class="mb-0 text-foreground-60">What we learned from a year of planning routes that work in snow, rain and summer heat.</p><div class="flex flex-wrap gap-2">
+                          <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Nature</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Planning</span>
+                      </div><a
+            href="#trails"
+            
+            class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white"
+            style="--slide-hover-bg: var(--color-foreground-100)"
+            
+            >Read post</a
+        >
+        </div>
+    </article>"
+`;
+
+exports[`server rendering > Molecules/PostTeaser/FeaturedWithoutImage renders valid markup 1`] = `
+"<article
+        class="grid grid-cols-1 overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm lg:grid-cols-2"
+    >
+        <div class="flex flex-col justify-center bg-background-80 p-6 lg:p-10"><time
+              class="block text-xs font-semibold tracking-wide text-foreground-60 uppercase"
+               datetime="2026-10-28"
+              >28 October 2026</time
+          ><h3 class="mt-3 mb-0 text-2xl leading-snug lg:text-3xl lg:leading-snug">Build Fast Without Losing Control: A Stable Digital Foundation for the Future</h3></div>
+        <div class="flex flex-col items-start justify-center gap-5 p-6 lg:p-10">
+            <p class="mb-0 text-foreground-60">How content management and the frontend could fit together in the upcoming years, for large and long-living web solutions that go beyond a small one-time created site.</p><div class="flex flex-wrap gap-2">
+                          <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Development</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">CMS</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Storybook</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">AI</span>
+                      </div><a
+            href="#build-fast"
+            
+            class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white"
+            style="--slide-hover-bg: var(--color-foreground-100)"
+            
+            >Read post</a
+        >
+        </div>
+    </article>"
+`;
+
+exports[`server rendering > Molecules/PostTeaser/WithoutLink renders valid markup 1`] = `
+"<article
+        class="flex items-center gap-6 border-b border-border px-6 py-6 lg:px-10 "
+    >
+        <div class="grid min-w-0 flex-1 gap-2 lg:grid-cols-[10rem_1fr] lg:gap-6">
+            <div class="lg:pt-1.5"><time
+              class="block text-xs font-semibold tracking-wide text-foreground-60 uppercase"
+               datetime="2026-08-14"
+              >14 August 2026</time
+          ></div>
+            <div>
+                <h3 class="mb-1">Five Quiet Places by the Sea</h3><p class="mb-0 line-clamp-2 text-sm text-foreground-60">Small harbours and empty beaches, and how to reach them without a car.</p>
+            </div>
+        </div>
+        
+    </article>"
+`;
+
 exports[`server rendering > Molecules/StackCard/ImageOnly renders valid markup 1`] = `
 "<div
         class="rounded-xl border border-border bg-background-100 p-2 shadow-lg"
@@ -393,6 +501,218 @@ exports[`server rendering > Molecules/StackCard/WithCaption renders valid markup
         <div class="relative h-full w-full overflow-hidden rounded-lg">
               <img src="https://placehold.co/400x530/627663/ffffff?text=Ocean" alt="Ocean view" class="absolute inset-0 h-full w-full object-cover" draggable="false" /><div class="absolute right-0 bottom-0 left-0 bg-white/60 px-4 py-3 backdrop-blur-sm"><p class="text-sm leading-snug text-text">A beautiful sunset over the calm ocean waves</p></div>
           </div>
+    </div>"
+`;
+
+exports[`server rendering > Organisms/BlogOverview/OnePost renders valid markup 1`] = `
+"<div>
+        <article
+        class="grid grid-cols-1 overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm lg:grid-cols-2"
+    >
+        <div class="flex flex-col justify-center bg-background-80 p-6 lg:p-10"><time
+              class="block text-xs font-semibold tracking-wide text-foreground-60 uppercase"
+               datetime="2026-10-28"
+              >28 October 2026</time
+          ><h3 class="mt-3 mb-0 text-2xl leading-snug lg:text-3xl lg:leading-snug">Build Fast Without Losing Control: A Stable Digital Foundation for the Future</h3></div>
+        <div class="flex flex-col items-start justify-center gap-5 p-6 lg:p-10">
+            <p class="mb-0 text-foreground-60">How content management and the frontend could fit together in the upcoming years, for large and long-living web solutions that go beyond a small one-time created site.</p><div class="flex flex-wrap gap-2">
+                          <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Development</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">CMS</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Storybook</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">AI</span>
+                      </div><a
+            href="#build-fast"
+            
+            class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white"
+            style="--slide-hover-bg: var(--color-foreground-100)"
+            
+            >Read post</a
+        >
+        </div>
+    </article>
+    </div>"
+`;
+
+exports[`server rendering > Organisms/BlogOverview/OnePostWithImage renders valid markup 1`] = `
+"<div>
+        <article
+        class="grid grid-cols-1 overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm lg:grid-cols-2"
+    >
+        <div class="relative h-56 sm:h-72 lg:h-auto lg:min-h-88">
+                      <img
+                          src="https://placehold.co/1200x800/4a564b/ffffff?text=Trails"
+                          alt="Trail through a forest"
+                          class="absolute inset-0 h-full w-full object-cover"
+                      />
+                  </div>
+        <div class="flex flex-col items-start justify-center gap-5 p-6 lg:p-10">
+            <div><time
+              class="block text-xs font-semibold tracking-wide text-foreground-60 uppercase"
+               datetime="2026-11-12"
+              >12 November 2026</time
+          ><h3 class="mt-3 mb-0 text-2xl leading-snug lg:text-3xl lg:leading-snug">Designing Trails for Every Season</h3></div><p class="mb-0 text-foreground-60">What we learned from a year of planning routes that work in snow, rain and summer heat.</p><div class="flex flex-wrap gap-2">
+                          <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Nature</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Planning</span>
+                      </div><a
+            href="#trails"
+            
+            class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white"
+            style="--slide-hover-bg: var(--color-foreground-100)"
+            
+            >Read post</a
+        >
+        </div>
+    </article>
+    </div>"
+`;
+
+exports[`server rendering > Organisms/BlogOverview/ThreePosts renders valid markup 1`] = `
+"<div>
+        <article
+        class="grid grid-cols-1 overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm lg:grid-cols-2"
+    >
+        <div class="relative h-56 sm:h-72 lg:h-auto lg:min-h-88">
+                      <img
+                          src="https://placehold.co/1200x800/4a564b/ffffff?text=Trails"
+                          alt="Trail through a forest"
+                          class="absolute inset-0 h-full w-full object-cover"
+                      />
+                  </div>
+        <div class="flex flex-col items-start justify-center gap-5 p-6 lg:p-10">
+            <div><time
+              class="block text-xs font-semibold tracking-wide text-foreground-60 uppercase"
+               datetime="2026-11-12"
+              >12 November 2026</time
+          ><h3 class="mt-3 mb-0 text-2xl leading-snug lg:text-3xl lg:leading-snug">Designing Trails for Every Season</h3></div><p class="mb-0 text-foreground-60">What we learned from a year of planning routes that work in snow, rain and summer heat.</p><div class="flex flex-wrap gap-2">
+                          <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Nature</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Planning</span>
+                      </div><a
+            href="#trails"
+            
+            class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white"
+            style="--slide-hover-bg: var(--color-foreground-100)"
+            
+            >Read post</a
+        >
+        </div>
+    </article><div class="mt-6 border-t border-border"><article
+        class="flex items-center gap-6 border-b border-border px-6 py-6 lg:px-10 slide-hover [--slide-hover-bg:var(--color-background-80)]"
+    >
+        <div class="grid min-w-0 flex-1 gap-2 lg:grid-cols-[10rem_1fr] lg:gap-6">
+            <div class="lg:pt-1.5"><time
+              class="block text-xs font-semibold tracking-wide text-foreground-60 uppercase"
+               datetime="2026-10-28"
+              >28 October 2026</time
+          ></div>
+            <div>
+                <h3 class="mb-1"><a
+              href="#build-fast"
+              
+              class="text-text no-underline after:absolute after:inset-0"
+              >Build Fast Without Losing Control: A Stable Digital Foundation for the Future</a
+          ></h3><p class="mb-0 line-clamp-2 text-sm text-foreground-60">How content management and the frontend could fit together in the upcoming years, for large and long-living web solutions that go beyond a small one-time created site.</p>
+            </div>
+        </div>
+        <span class="shrink-0 text-foreground-60"><svg
+        width="22"
+        height="22"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+        focusable="false"
+    >
+        <path d="M9 18l6-6-6-6"></path>
+    </svg></span>
+    </article><article
+        class="flex items-center gap-6 border-b border-border px-6 py-6 lg:px-10 slide-hover [--slide-hover-bg:var(--color-background-80)]"
+    >
+        <div class="grid min-w-0 flex-1 gap-2 lg:grid-cols-[10rem_1fr] lg:gap-6">
+            <div class="lg:pt-1.5"><time
+              class="block text-xs font-semibold tracking-wide text-foreground-60 uppercase"
+               datetime="2026-08-14"
+              >14 August 2026</time
+          ></div>
+            <div>
+                <h3 class="mb-1"><a
+              href="#quiet-places"
+              
+              class="text-text no-underline after:absolute after:inset-0"
+              >Five Quiet Places by the Sea</a
+          ></h3><p class="mb-0 line-clamp-2 text-sm text-foreground-60">Small harbours and empty beaches, and how to reach them without a car.</p>
+            </div>
+        </div>
+        <span class="shrink-0 text-foreground-60"><svg
+        width="22"
+        height="22"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+        focusable="false"
+    >
+        <path d="M9 18l6-6-6-6"></path>
+    </svg></span>
+    </article></div>
+    </div>"
+`;
+
+exports[`server rendering > Organisms/BlogOverview/TwoPosts renders valid markup 1`] = `
+"<div>
+        <article
+        class="grid grid-cols-1 overflow-hidden rounded-lg border border-border bg-background-100 shadow-sm lg:grid-cols-2"
+    >
+        <div class="flex flex-col justify-center bg-background-80 p-6 lg:p-10"><time
+              class="block text-xs font-semibold tracking-wide text-foreground-60 uppercase"
+               datetime="2026-10-28"
+              >28 October 2026</time
+          ><h3 class="mt-3 mb-0 text-2xl leading-snug lg:text-3xl lg:leading-snug">Build Fast Without Losing Control: A Stable Digital Foundation for the Future</h3></div>
+        <div class="flex flex-col items-start justify-center gap-5 p-6 lg:p-10">
+            <p class="mb-0 text-foreground-60">How content management and the frontend could fit together in the upcoming years, for large and long-living web solutions that go beyond a small one-time created site.</p><div class="flex flex-wrap gap-2">
+                          <span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Development</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">CMS</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">Storybook</span><span class="inline-block rounded-lg px-3 py-1.5 text-xs leading-none font-semibold bg-background-80 text-text">AI</span>
+                      </div><a
+            href="#build-fast"
+            
+            class="slide-hover inline-block cursor-pointer rounded border-0 leading-none font-bold no-underline px-5 py-[11px] text-sm bg-foreground-80 text-white"
+            style="--slide-hover-bg: var(--color-foreground-100)"
+            
+            >Read post</a
+        >
+        </div>
+    </article><div class="mt-6 border-t border-border"><article
+        class="flex items-center gap-6 border-b border-border px-6 py-6 lg:px-10 slide-hover [--slide-hover-bg:var(--color-background-80)]"
+    >
+        <div class="grid min-w-0 flex-1 gap-2 lg:grid-cols-[10rem_1fr] lg:gap-6">
+            <div class="lg:pt-1.5"><time
+              class="block text-xs font-semibold tracking-wide text-foreground-60 uppercase"
+               datetime="2026-08-14"
+              >14 August 2026</time
+          ></div>
+            <div>
+                <h3 class="mb-1"><a
+              href="#quiet-places"
+              
+              class="text-text no-underline after:absolute after:inset-0"
+              >Five Quiet Places by the Sea</a
+          ></h3><p class="mb-0 line-clamp-2 text-sm text-foreground-60">Small harbours and empty beaches, and how to reach them without a car.</p>
+            </div>
+        </div>
+        <span class="shrink-0 text-foreground-60"><svg
+        width="22"
+        height="22"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+        focusable="false"
+    >
+        <path d="M9 18l6-6-6-6"></path>
+    </svg></span>
+    </article></div>
     </div>"
 `;
 

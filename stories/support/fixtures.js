@@ -121,3 +121,35 @@ export const featureFlipCards = [
         text: "Augmented reality previews — explore destinations before you even pack your bags.",
     },
 ];
+
+export const blogPosts = [
+    {
+        heading: "Build Fast Without Losing Control: A Stable Digital Foundation for the Future",
+        text: "How content management and the frontend could fit together in the upcoming years, for large and long-living web solutions that go beyond a small one-time created site.",
+        date: "28 October 2026",
+        dateTime: "2026-10-28",
+        buttonLabel: "Read post",
+        buttonUrl: "#build-fast",
+        tags: [{ label: "Development" }, { label: "CMS" }, { label: "Storybook" }, { label: "AI" }],
+    },
+    {
+        heading: "Designing Trails for Every Season",
+        text: "What we learned from a year of planning routes that work in snow, rain and summer heat.",
+        date: "12 November 2026",
+        dateTime: "2026-11-12",
+        imageSrc: "https://placehold.co/1200x800/4a564b/ffffff?text=Trails",
+        imageAlt: "Trail through a forest",
+        buttonLabel: "Read post",
+        buttonUrl: "#trails",
+        tags: [{ label: "Nature" }, { label: "Planning" }],
+    },
+    {
+        heading: "Five Quiet Places by the Sea",
+        text: "Small harbours and empty beaches, and how to reach them without a car.",
+        date: "14 August 2026",
+        dateTime: "2026-08-14",
+        buttonLabel: "Read post",
+        buttonUrl: "#quiet-places",
+        tags: [{ label: "Beach" }],
+    },
+];

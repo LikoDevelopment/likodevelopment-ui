@@ -30,6 +30,7 @@ describe("server rendering", () => {
     });
 
     it("renders nothing for empty collections", () => {
+        expect(server.renderBlogOverview({ posts: [] })).toBe("");
         expect(server.renderCardStack({ cards: [] })).toBe("");
         expect(server.renderFlipCardGrid({ cards: [] })).toBe("");
         expect(server.renderButtonList({ buttons: [] })).toBe("");
